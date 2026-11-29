@@ -10,11 +10,11 @@ const HOST = '0.0.0.0';
 const TIMEZONE = 'Asia/Hong_Kong';
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'bus2026';
 
-// GitHub 自動備份設定（免費方案持久化儲存）
+// GitHub 自動備份設定（每 30 分鐘備份一次，並按日期建資料夾）
 const GITHUB_TOKEN = (process.env.GITHUB_TOKEN || '').trim();
 const GITHUB_REPO = (process.env.GITHUB_REPO || '').trim();
 const GITHUB_BRANCH = (process.env.GITHUB_BRANCH || 'main').trim();
-const GITHUB_BACKUP_INTERVAL_MS = 3 * 60 * 1000;
+const GITHUB_BACKUP_INTERVAL_MS = 30 * 60 * 1000;
 
 const KMB_API = 'https://data.etabus.gov.hk/v1/transport/kmb';
 const CTB_API = 'https://rt.data.gov.hk/v1/transport/citybus-nwfb';
@@ -86,15 +86,17 @@ function formatDate(ts) {
     return `${p.year}-${p.month}-${p.day}`;
 }
 
-function getStartupSessionTag() {
-    const p = getHkTimeParts(Date.now());
-    const yy = p.year.slice(-2);
-    return `${p.day}${p.month}${yy}_${p.hour}${p.minute}${p.second}`;
+function getDailyFilePaths(dateStr) {
+    const excelFilename = `bus_arrival_records_${dateStr}.xlsx`;
+    const csvFilename = `bus_arrival_records_${dateStr}.csv`;
+    return {
+        dateStr,
+        excelFilename,
+        excelFilePath: path.join(DATA_DIR, excelFilename),
+        csvFilename,
+        csvFilePath: path.join(DATA_DIR, csvFilename)
+    };
 }
-
-const SESSION_TAG = getStartupSessionTag();
-const SESSION_EXCEL_FILENAME = `bus_arrival_records_${SESSION_TAG}.xlsx`;
-const SESSION_EXCEL_FILE = path.join(DATA_DIR, SESSION_EXCEL_FILENAME);
 
 app.use(cors());
 app.use(express.json());
@@ -237,7 +239,7 @@ async function uploadFileToGithub(localFilePath, repoFilePath) {
             method: 'PUT',
             headers,
             body: JSON.stringify({
-                message: `Auto backup ${repoFilePath} (${formatTime(Date.now())})`,
+                message: `Auto backup ${repoFilePath} (${formatDate(Date.now())} ${formatTime(Date.now())})`,
                 content: contentBase64,
                 branch: GITHUB_BRANCH,
                 ...(sha ? { sha } : {})
@@ -295,13 +297,24 @@ async function triggerGithubBackup(force = false) {
 
     isBackingUpGithub = true;
     try {
+        // 先更新最新本地 Excel / CSV 確保日期切分正確
+        saveToExcel();
+
+        const todayStr = formatDate(now);
+        const daily = getDailyFilePaths(todayStr);
+        const datedFolder = `backups/${todayStr}`;
+
+        // 系統狀態還原檔（固定路徑方便重啟還原）
         const ok1 = await uploadFileToGithub(BOOKMARKS_FILE, 'backups/bookmarks.json');
         const ok2 = await uploadFileToGithub(ROLLING_48H_TRIPS_FILE, 'backups/trip_records_48h_rolling.json');
-        const ok3 = await uploadFileToGithub(ROLLING_48H_EXCEL_FILE, `backups/${ROLLING_48H_EXCEL_FILENAME}`);
-        const ok4 = await uploadFileToGithub(ROLLING_48H_CSV_FILE, `backups/${ROLLING_48H_CSV_FILENAME}`);
+
+        // 每日獨立 Excel & CSV（按日期開資料夾，且每個工作表只記錄當天資料）
+        const ok3 = await uploadFileToGithub(daily.excelFilePath, `${datedFolder}/${daily.excelFilename}`);
+        const ok4 = await uploadFileToGithub(daily.csvFilePath, `${datedFolder}/${daily.csvFilename}`);
+
         if (ok1 && ok2 && ok3 && ok4) {
             lastGithubBackupTs = now;
-            console.log(`☁️ [${formatTime(now)}] 已自動備份 Excel & CSV 記錄至 GitHub (${GITHUB_REPO} @ ${GITHUB_BRANCH})`);
+            console.log(`☁️ [${formatTime(now)}] 已自動備份至 GitHub 資料夾 ${datedFolder}/ (${GITHUB_REPO} @ ${GITHUB_BRANCH})`);
         }
     } finally {
         isBackingUpGithub = false;
@@ -489,14 +502,12 @@ function stitchFragmentedTrips() {
     }
 }
 
-function saveToExcel() {
-    const now = Date.now();
-    pruneOldTrips(now);
-
-    const sortedTrips = Object.values(trips).sort((a, b) => b.departureTs - a.departureTs);
-
+// ==========================================
+// 產生指定班次清單的 Excel Workbook 與明細表
+// ==========================================
+function buildWorkbookForTrips(targetTrips, emptyHintText = '尚無監察記錄，請在網頁將路線加入 Bookmark') {
     const detailRows = [];
-    sortedTrips.forEach(trip => {
+    targetTrips.forEach(trip => {
         const stopList = Object.values(trip.stops).sort((a, b) => a.seq - b.seq);
         stopList.forEach(st => {
             detailRows.push({
@@ -516,7 +527,7 @@ function saveToExcel() {
         });
     });
 
-    const matrixRows = sortedTrips.map(trip => {
+    const matrixRows = targetTrips.map(trip => {
         const row = {
             '日期': trip.date,
             '路線': `${trip.route} (${trip.operator === 'KMB' ? '九巴' : '城巴'})`,
@@ -536,7 +547,7 @@ function saveToExcel() {
     const wb = XLSX.utils.book_new();
 
     const wsDetail = XLSX.utils.json_to_sheet(
-        detailRows.length > 0 ? detailRows : [{ '提示': '尚無監察記錄，請在網頁將路線加入 Bookmark' }]
+        detailRows.length > 0 ? detailRows : [{ '提示': emptyHintText }]
     );
     wsDetail['!cols'] = [
         { wch: 12 }, { wch: 10 }, { wch: 8 }, { wch: 8 }, { wch: 24 },
@@ -560,23 +571,51 @@ function saveToExcel() {
     const wsBm = XLSX.utils.json_to_sheet(bmRows.length > 0 ? bmRows : [{ '提示': '尚無收藏路線' }]);
     XLSX.utils.book_append_sheet(wb, wsBm, '已Bookmark路線');
 
+    return { wb, wsDetail };
+}
+
+function saveToExcel() {
+    const now = Date.now();
+    pruneOldTrips(now);
+
+    const sortedTrips = Object.values(trips).sort((a, b) => b.departureTs - a.departureTs);
+    const todayStr = formatDate(now);
+    const todayTrips = sortedTrips.filter(t => t.date === todayStr);
+    const daily = getDailyFilePaths(todayStr);
+
+    // 1. 產生「僅包含今天單日資料」的 Excel & CSV（供每半小時上傳至 GitHub 當天資料夾及網頁下載）
+    const { wb: dailyWb, wsDetail: dailyWsDetail } = buildWorkbookForTrips(
+        todayTrips,
+        `今日 (${todayStr}) 尚無監察記錄`
+    );
+
     try {
-        XLSX.writeFile(wb, ROLLING_48H_EXCEL_FILE);
+        XLSX.writeFile(dailyWb, daily.excelFilePath);
+    } catch (err) {
+        console.error('⚠️ 寫入單日 Excel 失敗:', err.message);
+    }
+
+    try {
+        const dailyCsvContent = '\uFEFF' + XLSX.utils.sheet_to_csv(dailyWsDetail);
+        fs.writeFileSync(daily.csvFilePath, dailyCsvContent, 'utf8');
+    } catch (err) {
+        console.error('⚠️ 寫入單日 CSV 失敗:', err.message);
+    }
+
+    // 2. 產生 48 小時滾動主檔（供跨午夜時網頁繼續顯示近期班次）
+    const { wb: rollingWb, wsDetail: rollingWsDetail } = buildWorkbookForTrips(sortedTrips);
+
+    try {
+        XLSX.writeFile(rollingWb, ROLLING_48H_EXCEL_FILE);
     } catch (err) {
         console.error('⚠️ 寫入 48 小時滾動 Excel 失敗:', err.message);
     }
 
     try {
-        const csvContent = '\uFEFF' + XLSX.utils.sheet_to_csv(wsDetail);
-        fs.writeFileSync(ROLLING_48H_CSV_FILE, csvContent, 'utf8');
+        const rollingCsvContent = '\uFEFF' + XLSX.utils.sheet_to_csv(rollingWsDetail);
+        fs.writeFileSync(ROLLING_48H_CSV_FILE, rollingCsvContent, 'utf8');
     } catch (err) {
         console.error('⚠️ 寫入 48 小時 CSV 失敗:', err.message);
-    }
-
-    try {
-        XLSX.writeFile(wb, SESSION_EXCEL_FILE);
-    } catch (err) {
-        console.error('⚠️ 寫入 Session Excel 失敗:', err.message);
     }
 
     try {
@@ -1165,24 +1204,28 @@ app.get('/api/backup-now', async (req, res) => {
     saveBookmarks();
     saveToExcel();
     await triggerGithubBackup(true);
+    const todayStr = formatDate(Date.now());
     res.json({
         ok: !lastGithubBackupError,
         repo: GITHUB_REPO,
         branch: GITHUB_BRANCH,
+        backupFolder: `backups/${todayStr}`,
         lastGithubBackupTime: lastGithubBackupTs ? formatTime(lastGithubBackupTs) : '尚未成功',
         error: lastGithubBackupError || null
     });
 });
 
 app.get('/api/status', (req, res) => {
+    const daily = getDailyFilePaths(formatDate(Date.now()));
     res.json({
         running: true,
         drainMode,
+        dailyExcelFileName: daily.excelFilename,
+        dailyCsvFileName: daily.csvFilename,
         rollingExcelFileName: ROLLING_48H_EXCEL_FILENAME,
         rollingCsvFileName: ROLLING_48H_CSV_FILENAME,
-        excelFileName: ROLLING_48H_EXCEL_FILENAME,
-        sessionExcelFileName: SESSION_EXCEL_FILENAME,
-        excelPath: ROLLING_48H_EXCEL_FILE,
+        excelFileName: daily.excelFilename,
+        excelPath: daily.excelFilePath,
         lastPollTime: lastPollTimeStr,
         bookmarkCount: bookmarks.length,
         tripCount: Object.keys(trips).length,
@@ -1190,6 +1233,7 @@ app.get('/api/status', (req, res) => {
             configured: Boolean(GITHUB_TOKEN && GITHUB_REPO),
             repo: GITHUB_REPO || null,
             branch: GITHUB_BRANCH,
+            intervalMins: Math.round(GITHUB_BACKUP_INTERVAL_MS / 60000),
             lastBackupTime: lastGithubBackupTs ? formatTime(lastGithubBackupTs) : null,
             lastError: lastGithubBackupError || null
         },
@@ -1283,10 +1327,11 @@ app.get('/api/trips', (req, res) => {
 
 app.get('/api/download-excel', (req, res) => {
     saveToExcel();
-    if (fs.existsSync(ROLLING_48H_EXCEL_FILE)) {
+    const daily = getDailyFilePaths(formatDate(Date.now()));
+    if (fs.existsSync(daily.excelFilePath)) {
+        res.download(daily.excelFilePath, daily.excelFilename);
+    } else if (fs.existsSync(ROLLING_48H_EXCEL_FILE)) {
         res.download(ROLLING_48H_EXCEL_FILE, ROLLING_48H_EXCEL_FILENAME);
-    } else if (fs.existsSync(SESSION_EXCEL_FILE)) {
-        res.download(SESSION_EXCEL_FILE, SESSION_EXCEL_FILENAME);
     } else {
         res.status(404).send('尚未產生 Excel 檔案');
     }
@@ -1294,7 +1339,10 @@ app.get('/api/download-excel', (req, res) => {
 
 app.get('/api/download-csv', (req, res) => {
     saveToExcel();
-    if (fs.existsSync(ROLLING_48H_CSV_FILE)) {
+    const daily = getDailyFilePaths(formatDate(Date.now()));
+    if (fs.existsSync(daily.csvFilePath)) {
+        res.download(daily.csvFilePath, daily.csvFilename);
+    } else if (fs.existsSync(ROLLING_48H_CSV_FILE)) {
         res.download(ROLLING_48H_CSV_FILE, ROLLING_48H_CSV_FILENAME);
     } else {
         res.status(404).send('尚未產生 CSV 檔案');
@@ -1307,10 +1355,11 @@ async function bootstrap() {
     saveToExcel();
 
     app.listen(PORT, HOST, () => {
+        const daily = getDailyFilePaths(formatDate(Date.now()));
         console.log('====================================================');
         console.log(`✅ 雲端巴士班次與累積時間監察系統已啟動：http://${HOST}:${PORT}`);
-        console.log(`📊 48 小時滾動 Excel 主檔：${ROLLING_48H_EXCEL_FILENAME}`);
-        console.log(`📄 48 小時滾動 CSV 預覽檔：${ROLLING_48H_CSV_FILENAME}`);
+        console.log(`📅 單日 Excel 檔案：${daily.excelFilename} (每 30 分鐘備份至 backups/${daily.dateStr}/)`);
+        console.log(`📊 48 小時滾動緩存檔：${ROLLING_48H_EXCEL_FILENAME}`);
         console.log('====================================================');
         if (bookmarks.length > 0) {
             resolveDefaultBookmarkNames().then(() => scheduleNextPoll());
