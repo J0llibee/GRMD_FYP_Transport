@@ -1,1324 +1,4 @@
 {
-  "KMB_N260_outbound_1_DEP_1796580151784": {
-    "tripId": "KMB_N260_outbound_1_DEP_1796580151784",
-    "routeKeyPrefix": "KMB_N260_outbound_1",
-    "date": "2026-12-07",
-    "operator": "KMB",
-    "route": "N260",
-    "dirParam": "outbound",
-    "destTc": "美孚",
-    "destEn": "MEI FOO",
-    "departureTs": 1796580151784,
-    "departureTimeStr": "02:02:31",
-    "isEstimatedDep": false,
-    "stops": {
-      "1": {
-        "seq": 1,
-        "stopName": "屯門碼頭總站",
-        "stopNameEn": "TUEN MUN PIER HEAD B/T",
-        "scheduledEtaTs": 1796580000000,
-        "actualArrivalTs": 1796580151784,
-        "cumulativeMins": 0,
-        "status": "已由總站開出"
-      },
-      "2": {
-        "seq": 2,
-        "stopName": "美樂花園",
-        "stopNameEn": "MELODY GARDEN",
-        "scheduledEtaTs": 1796580182000,
-        "actualArrivalTs": 1796580456875,
-        "cumulativeMins": 5,
-        "status": "已到站"
-      },
-      "3": {
-        "seq": 3,
-        "stopName": "蝴蝶站",
-        "stopNameEn": "BUTTERFLY STATION",
-        "scheduledEtaTs": 1796580250000,
-        "actualArrivalTs": 1796580456875,
-        "cumulativeMins": 5,
-        "status": "已到站"
-      },
-      "4": {
-        "seq": 4,
-        "stopName": "新屯門中心",
-        "stopNameEn": "SUN TUEN MUN CENTRE",
-        "scheduledEtaTs": 1796580303000,
-        "actualArrivalTs": 1796580557483,
-        "cumulativeMins": 7,
-        "status": "已到站"
-      },
-      "5": {
-        "seq": 5,
-        "stopName": "龍門站",
-        "stopNameEn": "LUNG MUN STATION",
-        "scheduledEtaTs": 1796580370000,
-        "actualArrivalTs": 1796580607480,
-        "cumulativeMins": 8,
-        "status": "已到站"
-      },
-      "6": {
-        "seq": 6,
-        "stopName": "青雲站",
-        "stopNameEn": "TSING WUN STATION",
-        "scheduledEtaTs": 1796580462000,
-        "actualArrivalTs": 1796580735279,
-        "cumulativeMins": 10,
-        "status": "已到站"
-      },
-      "7": {
-        "seq": 7,
-        "stopName": "鳴琴站",
-        "stopNameEn": "MING KUM STATION",
-        "scheduledEtaTs": 1796580494000,
-        "actualArrivalTs": 1796580735279,
-        "cumulativeMins": 10,
-        "status": "已到站"
-      },
-      "8": {
-        "seq": 8,
-        "stopName": "石排站",
-        "stopNameEn": "SHEK PAI STATION",
-        "scheduledEtaTs": 1796580630000,
-        "actualArrivalTs": 1796580888078,
-        "cumulativeMins": 12,
-        "status": "已到站"
-      },
-      "9": {
-        "seq": 9,
-        "stopName": "新圍苑",
-        "stopNameEn": "SAN WAI COURT",
-        "scheduledEtaTs": 1796580744000,
-        "actualArrivalTs": 1796580994790,
-        "cumulativeMins": 14,
-        "status": "已到站"
-      },
-      "10": {
-        "seq": 10,
-        "stopName": "兆邦苑",
-        "stopNameEn": "SIU PONG COURT",
-        "scheduledEtaTs": 1796580831000,
-        "actualArrivalTs": 1796580994790,
-        "cumulativeMins": 14,
-        "status": "已到站"
-      },
-      "11": {
-        "seq": 11,
-        "stopName": "寶田轉車站 - 寶田",
-        "stopNameEn": "PO TIN BBI - PO TIN",
-        "scheduledEtaTs": 1796580932000,
-        "actualArrivalTs": 1796581095388,
-        "cumulativeMins": 16,
-        "status": "已到站"
-      },
-      "12": {
-        "seq": 12,
-        "stopName": "大興警署",
-        "stopNameEn": "TAI HING POLICE STATION",
-        "scheduledEtaTs": 1796581051000,
-        "actualArrivalTs": 1796581196285,
-        "cumulativeMins": 17,
-        "status": "已到站"
-      },
-      "13": {
-        "seq": 13,
-        "stopName": "麒麟圍",
-        "stopNameEn": "KEI LUN WAI",
-        "scheduledEtaTs": 1796581186000,
-        "actualArrivalTs": 1796581332374,
-        "cumulativeMins": 20,
-        "status": "已到站"
-      },
-      "14": {
-        "seq": 14,
-        "stopName": "欣田邨",
-        "stopNameEn": "YAN TIN ESTATE",
-        "scheduledEtaTs": 1796581264000,
-        "actualArrivalTs": 1796581432074,
-        "cumulativeMins": 21,
-        "status": "已到站"
-      },
-      "15": {
-        "seq": 15,
-        "stopName": "五柳路",
-        "stopNameEn": "NG LAU ROAD",
-        "scheduledEtaTs": 1796581349000,
-        "actualArrivalTs": 1796581483383,
-        "cumulativeMins": 22,
-        "status": "已到站"
-      },
-      "16": {
-        "seq": 16,
-        "stopName": "虎地",
-        "stopNameEn": "FU TEI",
-        "scheduledEtaTs": 1796581420000,
-        "actualArrivalTs": 1796581588075,
-        "cumulativeMins": 24,
-        "status": "已到站"
-      },
-      "17": {
-        "seq": 17,
-        "stopName": "紅橋",
-        "stopNameEn": "HUNG KIU",
-        "scheduledEtaTs": 1796581500000,
-        "actualArrivalTs": 1796581690992,
-        "cumulativeMins": 26,
-        "status": "已到站"
-      },
-      "18": {
-        "seq": 18,
-        "stopName": "新墟街市",
-        "stopNameEn": "SAN HUI MARKET",
-        "scheduledEtaTs": 1796581562000,
-        "actualArrivalTs": 1796581690992,
-        "cumulativeMins": 26,
-        "status": "已到站"
-      },
-      "19": {
-        "seq": 19,
-        "stopName": "屯門市中心總站",
-        "stopNameEn": "TUEN MUN CENTRAL BUS TERMINUS",
-        "scheduledEtaTs": 1796581670000,
-        "actualArrivalTs": 1796581949189,
-        "cumulativeMins": 30,
-        "status": "已到站"
-      },
-      "20": {
-        "seq": 20,
-        "stopName": "安定邨",
-        "stopNameEn": "ON TING ESTATE",
-        "scheduledEtaTs": 1796581759000,
-        "actualArrivalTs": 1796582003885,
-        "cumulativeMins": 31,
-        "status": "已到站"
-      },
-      "21": {
-        "seq": 21,
-        "stopName": "兆麟苑",
-        "stopNameEn": "SIU LUN COURT",
-        "scheduledEtaTs": 1796581841000,
-        "actualArrivalTs": 1796582003885,
-        "cumulativeMins": 31,
-        "status": "已到站"
-      },
-      "22": {
-        "seq": 22,
-        "stopName": "豐景園",
-        "stopNameEn": "GOODVIEW GARDEN",
-        "scheduledEtaTs": 1796581922000,
-        "actualArrivalTs": 1796582106186,
-        "cumulativeMins": 33,
-        "status": "已到站"
-      },
-      "23": {
-        "seq": 23,
-        "stopName": "屯門公路轉車站",
-        "stopNameEn": "TUEN MUN ROAD BBI",
-        "scheduledEtaTs": 1796582377000,
-        "actualArrivalTs": 1796582547686,
-        "cumulativeMins": 40,
-        "status": "已到站"
-      },
-      "24": {
-        "seq": 24,
-        "stopName": "荃景圍天橋",
-        "stopNameEn": "TSUEN KING CIRCUIT FLYOVER",
-        "scheduledEtaTs": 1796582996000,
-        "actualArrivalTs": 1796583116292,
-        "cumulativeMins": 49,
-        "status": "已到站"
-      },
-      "25": {
-        "seq": 25,
-        "stopName": "愉景新城",
-        "stopNameEn": "DISCOVERY PARK",
-        "scheduledEtaTs": 1796583082000,
-        "actualArrivalTs": 1796583323084,
-        "cumulativeMins": 53,
-        "status": "已到站"
-      },
-      "26": {
-        "seq": 26,
-        "stopName": "荃灣站",
-        "stopNameEn": "TSUEN WAN STATION",
-        "scheduledEtaTs": 1796583143000,
-        "actualArrivalTs": 1796583375182,
-        "cumulativeMins": 54,
-        "status": "已到站"
-      },
-      "27": {
-        "seq": 27,
-        "stopName": "荃灣眾安街",
-        "stopNameEn": "CHUNG ON STREET TSUEN WAN",
-        "scheduledEtaTs": 1796583228000,
-        "actualArrivalTs": 1796583477981,
-        "cumulativeMins": 55,
-        "status": "已到站"
-      },
-      "28": {
-        "seq": 28,
-        "stopName": "大窩口轉車站 -大窩口站",
-        "stopNameEn": "TAI WO HAU BBI -TAI WO HAU STATION",
-        "scheduledEtaTs": 1796583347000,
-        "actualArrivalTs": 1796583588975,
-        "cumulativeMins": 57,
-        "status": "已到站"
-      },
-      "29": {
-        "seq": 29,
-        "stopName": "昌榮路迴旋處",
-        "stopNameEn": "CHEUNG WING ROAD GYRATORY",
-        "scheduledEtaTs": 1796583444000,
-        "actualArrivalTs": 1796583695077,
-        "cumulativeMins": 59,
-        "status": "已到站"
-      },
-      "30": {
-        "seq": 30,
-        "stopName": "葵俊苑",
-        "stopNameEn": "KWAI CHUN COURT",
-        "scheduledEtaTs": 1796583536000,
-        "actualArrivalTs": 1796583856680,
-        "cumulativeMins": 62,
-        "status": "已到站"
-      },
-      "31": {
-        "seq": 31,
-        "stopName": "新葵興花園",
-        "stopNameEn": "SUN KWAI HING GARDENS",
-        "scheduledEtaTs": 1796583581000,
-        "actualArrivalTs": 1796583856680,
-        "cumulativeMins": 62,
-        "status": "已到站"
-      },
-      "32": {
-        "seq": 32,
-        "stopName": "葵芳邨",
-        "stopNameEn": "KWAI FONG ESTATE",
-        "scheduledEtaTs": 1796583633000,
-        "actualArrivalTs": 1796583856680,
-        "cumulativeMins": 62,
-        "status": "已到站"
-      },
-      "33": {
-        "seq": 33,
-        "stopName": "葵涌道荔景邨",
-        "stopNameEn": "LAI KING ESTATE KWAI CHUNG ROAD",
-        "scheduledEtaTs": 1796583744000,
-        "actualArrivalTs": 1796584067574,
-        "cumulativeMins": 65,
-        "status": "已到站"
-      },
-      "34": {
-        "seq": 34,
-        "stopName": "葵涌交滙處",
-        "stopNameEn": "KWAI CHUNG INTERCHANGE",
-        "scheduledEtaTs": 1796583901000,
-        "actualArrivalTs": 1796584144080,
-        "cumulativeMins": 67,
-        "status": "已到站"
-      },
-      "35": {
-        "seq": 35,
-        "stopName": "美孚轉車站",
-        "stopNameEn": "MEI FOO BBI",
-        "scheduledEtaTs": 1796583976000,
-        "actualArrivalTs": 1796584227875,
-        "cumulativeMins": 68,
-        "status": "已到站"
-      },
-      "36": {
-        "seq": 36,
-        "stopName": "美孚巴士總站",
-        "stopNameEn": "MEI FOO BUS TERMINUS",
-        "scheduledEtaTs": 1796584104000,
-        "actualArrivalTs": 1796584227875,
-        "cumulativeMins": 68,
-        "status": "已到站"
-      }
-    }
-  },
-  "KMB_N260_inbound_1_DEP_1796580151784": {
-    "tripId": "KMB_N260_inbound_1_DEP_1796580151784",
-    "routeKeyPrefix": "KMB_N260_inbound_1",
-    "date": "2026-12-07",
-    "operator": "KMB",
-    "route": "N260",
-    "dirParam": "inbound",
-    "destTc": "屯門碼頭",
-    "destEn": "TUEN MUN PIER HEAD",
-    "departureTs": 1796580151784,
-    "departureTimeStr": "02:02:31",
-    "isEstimatedDep": false,
-    "stops": {
-      "1": {
-        "seq": 1,
-        "stopName": "美孚巴士總站",
-        "stopNameEn": "MEI FOO BUS TERMINUS",
-        "scheduledEtaTs": 1796580000000,
-        "actualArrivalTs": 1796580151784,
-        "cumulativeMins": 0,
-        "status": "已由總站開出"
-      },
-      "2": {
-        "seq": 2,
-        "stopName": "美孚轉車站",
-        "stopNameEn": "MEI FOO BBI",
-        "scheduledEtaTs": null,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
-      },
-      "3": {
-        "seq": 3,
-        "stopName": "葵涌交滙處",
-        "stopNameEn": "KWAI CHUNG INTERCHANGE",
-        "scheduledEtaTs": null,
-        "actualArrivalTs": 1796580356885,
-        "cumulativeMins": 3,
-        "status": "已到站"
-      },
-      "4": {
-        "seq": 4,
-        "stopName": "葵涌道荔景邨",
-        "stopNameEn": "LAI KING ESTATE KWAI CHUNG ROAD",
-        "scheduledEtaTs": 1796582065000,
-        "actualArrivalTs": 1796580456875,
-        "cumulativeMins": 5,
-        "status": "已到站"
-      },
-      "5": {
-        "seq": 5,
-        "stopName": "葵芳邨",
-        "stopNameEn": "KWAI FONG ESTATE",
-        "scheduledEtaTs": 1796582163000,
-        "actualArrivalTs": 1796580557483,
-        "cumulativeMins": 7,
-        "status": "已到站"
-      },
-      "6": {
-        "seq": 6,
-        "stopName": "葵涌耀榮里",
-        "stopNameEn": "YIU WING LANE KWAI CHUNG",
-        "scheduledEtaTs": 1796582347000,
-        "actualArrivalTs": 1796580735279,
-        "cumulativeMins": 10,
-        "status": "已到站"
-      },
-      "7": {
-        "seq": 7,
-        "stopName": "葵涌健全街",
-        "stopNameEn": "KIN CHUEN STREET KWAI CHUNG",
-        "scheduledEtaTs": 1796582389000,
-        "actualArrivalTs": 1796580735279,
-        "cumulativeMins": 10,
-        "status": "已到站"
-      },
-      "8": {
-        "seq": 8,
-        "stopName": "大窩口轉車站-大窩口站",
-        "stopNameEn": "TAI WO HAU BBI-TAI WO HAU STATION",
-        "scheduledEtaTs": 1796582437000,
-        "actualArrivalTs": 1796580785979,
-        "cumulativeMins": 11,
-        "status": "已到站"
-      },
-      "9": {
-        "seq": 9,
-        "stopName": "荃灣眾安街",
-        "stopNameEn": "CHUNG ON STREET TSUEN WAN",
-        "scheduledEtaTs": 1796582528000,
-        "actualArrivalTs": 1796580888078,
-        "cumulativeMins": 12,
-        "status": "已到站"
-      },
-      "10": {
-        "seq": 10,
-        "stopName": "荃灣建明街",
-        "stopNameEn": "KIN MING STREET TSUEN WAN",
-        "scheduledEtaTs": 1796582617000,
-        "actualArrivalTs": 1796580888078,
-        "cumulativeMins": 12,
-        "status": "已到站"
-      },
-      "11": {
-        "seq": 11,
-        "stopName": "荃景圍天橋",
-        "stopNameEn": "TSUEN KING CIRCUIT FLYOVER",
-        "scheduledEtaTs": 1796582749000,
-        "actualArrivalTs": 1796581196285,
-        "cumulativeMins": 17,
-        "status": "已到站"
-      },
-      "12": {
-        "seq": 12,
-        "stopName": "屯門公路轉車站",
-        "stopNameEn": "TUEN MUN ROAD BBI",
-        "scheduledEtaTs": 1796583370000,
-        "actualArrivalTs": 1796581690992,
-        "cumulativeMins": 26,
-        "status": "已到站"
-      },
-      "13": {
-        "seq": 13,
-        "stopName": "豐景園",
-        "stopNameEn": "GOODVIEW GARDEN",
-        "scheduledEtaTs": 1796583785000,
-        "actualArrivalTs": 1796582157583,
-        "cumulativeMins": 33,
-        "status": "已到站"
-      },
-      "14": {
-        "seq": 14,
-        "stopName": "翠寧花園",
-        "stopNameEn": "TSUI NING GARDEN",
-        "scheduledEtaTs": 1796583824000,
-        "actualArrivalTs": 1796582157583,
-        "cumulativeMins": 33,
-        "status": "已到站"
-      },
-      "15": {
-        "seq": 15,
-        "stopName": "友愛邨",
-        "stopNameEn": "YAU OI ESTATE",
-        "scheduledEtaTs": 1796583957000,
-        "actualArrivalTs": 1796582366384,
-        "cumulativeMins": 37,
-        "status": "已到站"
-      },
-      "16": {
-        "seq": 16,
-        "stopName": "屯門市廣場",
-        "stopNameEn": "TUEN MUN TOWN PLAZA",
-        "scheduledEtaTs": 1796584086000,
-        "actualArrivalTs": 1796582419486,
-        "cumulativeMins": 38,
-        "status": "已到站"
-      },
-      "17": {
-        "seq": 17,
-        "stopName": "新墟街市",
-        "stopNameEn": "SAN HUI MARKET",
-        "scheduledEtaTs": 1796584151000,
-        "actualArrivalTs": 1796582419486,
-        "cumulativeMins": 38,
-        "status": "已到站"
-      },
-      "18": {
-        "seq": 18,
-        "stopName": "紅橋",
-        "stopNameEn": "HUNG KIU",
-        "scheduledEtaTs": 1796584205000,
-        "actualArrivalTs": 1796582547686,
-        "cumulativeMins": 40,
-        "status": "已到站"
-      },
-      "19": {
-        "seq": 19,
-        "stopName": "虎地",
-        "stopNameEn": "FU TEI",
-        "scheduledEtaTs": 1796584305000,
-        "actualArrivalTs": 1796582651186,
-        "cumulativeMins": 42,
-        "status": "已到站"
-      },
-      "20": {
-        "seq": 20,
-        "stopName": "五柳路",
-        "stopNameEn": "NG LAU ROAD",
-        "scheduledEtaTs": 1796584365000,
-        "actualArrivalTs": 1796582702385,
-        "cumulativeMins": 43,
-        "status": "已到站"
-      },
-      "21": {
-        "seq": 21,
-        "stopName": "兆康路",
-        "stopNameEn": "SIU HONG ROAD",
-        "scheduledEtaTs": 1796584418000,
-        "actualArrivalTs": 1796582702385,
-        "cumulativeMins": 43,
-        "status": "已到站"
-      },
-      "22": {
-        "seq": 22,
-        "stopName": "兆康苑兆賢閣",
-        "stopNameEn": "SIU YIN HOUSE SIU HONG COURT",
-        "scheduledEtaTs": 1796584521000,
-        "actualArrivalTs": 1796582960891,
-        "cumulativeMins": 47,
-        "status": "已到站"
-      },
-      "23": {
-        "seq": 23,
-        "stopName": "屯門醫院",
-        "stopNameEn": "TUEN MUN HOSPITAL",
-        "scheduledEtaTs": 1796584560000,
-        "actualArrivalTs": 1796582960891,
-        "cumulativeMins": 47,
-        "status": "已到站"
-      },
-      "24": {
-        "seq": 24,
-        "stopName": "寶怡花園",
-        "stopNameEn": "BLOSSOM GARDEN",
-        "scheduledEtaTs": 1796584694000,
-        "actualArrivalTs": 1796583063480,
-        "cumulativeMins": 49,
-        "status": "已到站"
-      },
-      "25": {
-        "seq": 25,
-        "stopName": "寶田轉車站 - 盈豐園",
-        "stopNameEn": "PO TIN BBI - GOODRICH GARDEN",
-        "scheduledEtaTs": 1796584782000,
-        "actualArrivalTs": 1796583116292,
-        "cumulativeMins": 49,
-        "status": "已到站"
-      },
-      "26": {
-        "seq": 26,
-        "stopName": "田景邨田樂樓",
-        "stopNameEn": "TIN LOK HOUSE TIN KING ESTATE",
-        "scheduledEtaTs": 1796584861000,
-        "actualArrivalTs": 1796583220478,
-        "cumulativeMins": 51,
-        "status": "已到站"
-      },
-      "27": {
-        "seq": 27,
-        "stopName": "田景邨田裕樓",
-        "stopNameEn": "TIN YUE HOUSE TIN KING ESTATE",
-        "scheduledEtaTs": 1796584936000,
-        "actualArrivalTs": 1796583323084,
-        "cumulativeMins": 53,
-        "status": "已到站"
-      },
-      "28": {
-        "seq": 28,
-        "stopName": "石排站",
-        "stopNameEn": "SHEK PAI STATION",
-        "scheduledEtaTs": 1796585046000,
-        "actualArrivalTs": 1796583375182,
-        "cumulativeMins": 54,
-        "status": "已到站"
-      },
-      "29": {
-        "seq": 29,
-        "stopName": "鳴琴站",
-        "stopNameEn": "MING KUM STATION",
-        "scheduledEtaTs": 1796585168000,
-        "actualArrivalTs": 1796583477981,
-        "cumulativeMins": 55,
-        "status": "已到站"
-      },
-      "30": {
-        "seq": 30,
-        "stopName": "青雲站",
-        "stopNameEn": "TSING WUN STATION",
-        "scheduledEtaTs": 1796585233000,
-        "actualArrivalTs": 1796583588975,
-        "cumulativeMins": 57,
-        "status": "已到站"
-      },
-      "31": {
-        "seq": 31,
-        "stopName": "聖彼得堂",
-        "stopNameEn": "ST. PETER CHURCH",
-        "scheduledEtaTs": 1796585264000,
-        "actualArrivalTs": 1796583588975,
-        "cumulativeMins": 57,
-        "status": "已到站"
-      },
-      "32": {
-        "seq": 32,
-        "stopName": "富健花園",
-        "stopNameEn": "GLORIOUS GARDEN",
-        "scheduledEtaTs": 1796585363000,
-        "actualArrivalTs": 1796583695077,
-        "cumulativeMins": 59,
-        "status": "已到站"
-      },
-      "33": {
-        "seq": 33,
-        "stopName": "新屯門中心",
-        "stopNameEn": "SUN TUEN MUN CENTRE",
-        "scheduledEtaTs": null,
-        "actualArrivalTs": 1796583749586,
-        "cumulativeMins": 60,
-        "status": "已到站"
-      },
-      "34": {
-        "seq": 34,
-        "stopName": "兆山苑柳景閣",
-        "stopNameEn": "LAU KING HOUSE SIU SHAN COURT",
-        "scheduledEtaTs": 1796585432000,
-        "actualArrivalTs": 1796583749586,
-        "cumulativeMins": 60,
-        "status": "已到站"
-      },
-      "35": {
-        "seq": 35,
-        "stopName": "蝴蝶邨蝶心樓",
-        "stopNameEn": "TIP SUM HOUSE BUTTERFLY ESTATE",
-        "scheduledEtaTs": 1796585532000,
-        "actualArrivalTs": 1796583856680,
-        "cumulativeMins": 62,
-        "status": "已到站"
-      },
-      "36": {
-        "seq": 36,
-        "stopName": "湖景邨湖碧樓",
-        "stopNameEn": "WU PIK HOUSE WU KING ESTATE",
-        "scheduledEtaTs": 1796585572000,
-        "actualArrivalTs": 1796583962683,
-        "cumulativeMins": 64,
-        "status": "已到站"
-      },
-      "37": {
-        "seq": 37,
-        "stopName": "屯門碼頭(兆禧苑)",
-        "stopNameEn": "TUEN MUN PIER HEAD(SIU HEI COURT)",
-        "scheduledEtaTs": 1796585634000,
-        "actualArrivalTs": 1796583962683,
-        "cumulativeMins": 64,
-        "status": "已到站"
-      },
-      "38": {
-        "seq": 38,
-        "stopName": "屯門碼頭總站",
-        "stopNameEn": "TUEN MUN PIER HEAD B/T",
-        "scheduledEtaTs": 1796585691000,
-        "actualArrivalTs": 1796584686582,
-        "cumulativeMins": 76,
-        "status": "已到站"
-      }
-    }
-  },
-  "CTB_N962_outbound_1_DEP_1796580900000": {
-    "tripId": "CTB_N962_outbound_1_DEP_1796580900000",
-    "routeKeyPrefix": "CTB_N962_outbound_1",
-    "date": "2026-12-07",
-    "operator": "CTB",
-    "route": "N962",
-    "dirParam": "outbound",
-    "destTc": "銅鑼灣 (摩頓台)",
-    "destEn": "Causeway Bay (Moreton Terrace)",
-    "departureTs": 1796580900000,
-    "departureTimeStr": "02:15:00",
-    "isEstimatedDep": false,
-    "stops": {
-      "1": {
-        "seq": 1,
-        "stopName": "龍門居",
-        "stopNameEn": "Lung Mun Oasis",
-        "scheduledEtaTs": 1796580900000,
-        "actualArrivalTs": 1796580900000,
-        "cumulativeMins": 0,
-        "status": "已由總站開出"
-      },
-      "2": {
-        "seq": 2,
-        "stopName": "富健花園, 龍門路",
-        "stopNameEn": "Glorious Garden, Lung Mun Road",
-        "scheduledEtaTs": 1796580961000,
-        "actualArrivalTs": 1796580929785,
-        "cumulativeMins": 0,
-        "status": "已到站"
-      },
-      "3": {
-        "seq": 3,
-        "stopName": "新屯門中心, 龍門路",
-        "stopNameEn": "Sun Tuen Mun Centre, Lung Mun Road",
-        "scheduledEtaTs": 1796580979000,
-        "actualArrivalTs": 1796580952079,
-        "cumulativeMins": 1,
-        "status": "已到站"
-      },
-      "4": {
-        "seq": 4,
-        "stopName": "兆山苑, 龍門路",
-        "stopNameEn": "Siu Shan Court, Lung Mun Road",
-        "scheduledEtaTs": 1796581048000,
-        "actualArrivalTs": 1796581006790,
-        "cumulativeMins": 2,
-        "status": "已到站"
-      },
-      "5": {
-        "seq": 5,
-        "stopName": "蝴蝶邨蝶心樓, 湖翠路",
-        "stopNameEn": "Tip Sum House Butterfly Estate, Wu Chui Road",
-        "scheduledEtaTs": 1796581150000,
-        "actualArrivalTs": 1796581145281,
-        "cumulativeMins": 4,
-        "status": "已到站"
-      },
-      "6": {
-        "seq": 6,
-        "stopName": "湖景邨湖碧樓, 湖翠路",
-        "stopNameEn": "Wu Pik House Wu King Estate, Wu Chui Road",
-        "scheduledEtaTs": 1796581186000,
-        "actualArrivalTs": 1796581157281,
-        "cumulativeMins": 4,
-        "status": "已到站"
-      },
-      "7": {
-        "seq": 7,
-        "stopName": "湖景邨湖畔樓, 湖景路",
-        "stopNameEn": "Wu Boon House Wu King Estate, Wu King Road",
-        "scheduledEtaTs": 1796581248000,
-        "actualArrivalTs": 1796581196285,
-        "cumulativeMins": 5,
-        "status": "已到站"
-      },
-      "8": {
-        "seq": 8,
-        "stopName": "湖景邨湖翠樓, 湖景路",
-        "stopNameEn": "Wu Tsui House Wu King Estate, Wu King Road",
-        "scheduledEtaTs": 1796581288000,
-        "actualArrivalTs": 1796581250187,
-        "cumulativeMins": 6,
-        "status": "已到站"
-      },
-      "9": {
-        "seq": 9,
-        "stopName": "屯門中央廣場, 海榮路",
-        "stopNameEn": "Tuen Mun Central Square, Hoi Wing Road",
-        "scheduledEtaTs": 1796581448000,
-        "actualArrivalTs": 1796581455984,
-        "cumulativeMins": 9,
-        "status": "已到站"
-      },
-      "10": {
-        "seq": 10,
-        "stopName": "老鼠洲兒童遊樂場, 海榮路",
-        "stopNameEn": "Mouse Island Children's Playground, Hoi Wing Road",
-        "scheduledEtaTs": 1796581502000,
-        "actualArrivalTs": 1796581559083,
-        "cumulativeMins": 11,
-        "status": "已到站"
-      },
-      "11": {
-        "seq": 11,
-        "stopName": "三聖邨, 青山公路",
-        "stopNameEn": "Sam Shing Estate, Castle Peak Road",
-        "scheduledEtaTs": 1796581591000,
-        "actualArrivalTs": 1796581610585,
-        "cumulativeMins": 12,
-        "status": "已到站"
-      },
-      "12": {
-        "seq": 12,
-        "stopName": "青山灣泳灘, 青山公路",
-        "stopNameEn": "Castle Peak Beach, Castle Peak Road",
-        "scheduledEtaTs": 1796581621000,
-        "actualArrivalTs": 1796581918888,
-        "cumulativeMins": 17,
-        "status": "已到站"
-      },
-      "13": {
-        "seq": 13,
-        "stopName": "海景花園, 青山公路",
-        "stopNameEn": "Seaview Garden, Castle Peak Road",
-        "scheduledEtaTs": 1796581653000,
-        "actualArrivalTs": 1796581918888,
-        "cumulativeMins": 17,
-        "status": "已到站"
-      },
-      "14": {
-        "seq": 14,
-        "stopName": "咖啡灣, 青山公路",
-        "stopNameEn": "Cafeteria Beach, Castle Peak Road",
-        "scheduledEtaTs": 1796581696000,
-        "actualArrivalTs": 1796581972977,
-        "cumulativeMins": 18,
-        "status": "已到站"
-      },
-      "15": {
-        "seq": 15,
-        "stopName": "黃金泳灘, 青山公路",
-        "stopNameEn": "Golden Beach, Castle Peak Road",
-        "scheduledEtaTs": 1796581752000,
-        "actualArrivalTs": 1796582027481,
-        "cumulativeMins": 19,
-        "status": "已到站"
-      },
-      "16": {
-        "seq": 16,
-        "stopName": "香港黃金海岸, 青山公路",
-        "stopNameEn": "Hong Kong Gold Coast, Castle Peak Road",
-        "scheduledEtaTs": 1796581782000,
-        "actualArrivalTs": 1796582078278,
-        "cumulativeMins": 20,
-        "status": "已到站"
-      },
-      "17": {
-        "seq": 17,
-        "stopName": "嘉和里村, 青山公路",
-        "stopNameEn": "Kar Wo Lei Tsuen, Castle Peak Road",
-        "scheduledEtaTs": 1796581848000,
-        "actualArrivalTs": 1796582129782,
-        "cumulativeMins": 20,
-        "status": "已到站"
-      },
-      "18": {
-        "seq": 18,
-        "stopName": "小秀村, 青山公路",
-        "stopNameEn": "Siu Sau Tsuen, Castle Peak Road",
-        "scheduledEtaTs": 1796581893000,
-        "actualArrivalTs": 1796582141782,
-        "cumulativeMins": 21,
-        "status": "已到站"
-      },
-      "19": {
-        "seq": 19,
-        "stopName": "愛琴灣, 青山公路",
-        "stopNameEn": "The Aegean, Castle Peak Road",
-        "scheduledEtaTs": 1796581942000,
-        "actualArrivalTs": 1796582180684,
-        "cumulativeMins": 21,
-        "status": "已到站"
-      },
-      "20": {
-        "seq": 20,
-        "stopName": "小欖新村, 青山公路",
-        "stopNameEn": "Siu Lam San Tsuen, Castle Peak Road",
-        "scheduledEtaTs": 1796581966000,
-        "actualArrivalTs": 1796582180684,
-        "cumulativeMins": 21,
-        "status": "已到站"
-      },
-      "21": {
-        "seq": 21,
-        "stopName": "小欖村, 青山公路",
-        "stopNameEn": "Siu Lam Tsuen, Castle Peak Road",
-        "scheduledEtaTs": 1796582003000,
-        "actualArrivalTs": 1796582232286,
-        "cumulativeMins": 22,
-        "status": "已到站"
-      },
-      "22": {
-        "seq": 22,
-        "stopName": "澄麗路, 青山公路",
-        "stopNameEn": "Ching Lai Road, Castle Peak Road",
-        "scheduledEtaTs": 1796582023000,
-        "actualArrivalTs": 1796582284190,
-        "cumulativeMins": 23,
-        "status": "已到站"
-      },
-      "23": {
-        "seq": 23,
-        "stopName": "大欖涌, 青山公路",
-        "stopNameEn": "Tai Lam Chung, Castle Peak Road",
-        "scheduledEtaTs": 1796582109000,
-        "actualArrivalTs": 1796582336679,
-        "cumulativeMins": 24,
-        "status": "已到站"
-      },
-      "24": {
-        "seq": 24,
-        "stopName": "屯門公路巴士轉乘站, 青山公路",
-        "stopNameEn": "Tuen Mun Road Bus-Bus Interchange, Castle Peak Road",
-        "scheduledEtaTs": 1796582178000,
-        "actualArrivalTs": 1796582389983,
-        "cumulativeMins": 25,
-        "status": "已到站"
-      },
-      "25": {
-        "seq": 25,
-        "stopName": "西區海底隧道巴士轉乘站",
-        "stopNameEn": "Western Harbour Crossing Bus-Bus Interchange",
-        "scheduledEtaTs": 1796583415000,
-        "actualArrivalTs": 1796583612574,
-        "cumulativeMins": 45,
-        "status": "已到站"
-      },
-      "26": {
-        "seq": 26,
-        "stopName": "港澳碼頭, 干諾道中",
-        "stopNameEn": "Macao Ferry, Connaught Road Central",
-        "scheduledEtaTs": 1796583754000,
-        "actualArrivalTs": 1796583933179,
-        "cumulativeMins": 51,
-        "status": "已到站"
-      },
-      "27": {
-        "seq": 27,
-        "stopName": "海港政府大樓, 統一碼頭道",
-        "stopNameEn": "Harbour Building, Pier Road",
-        "scheduledEtaTs": 1796583829000,
-        "actualArrivalTs": 1796583987381,
-        "cumulativeMins": 51,
-        "status": "已到站"
-      },
-      "28": {
-        "seq": 28,
-        "stopName": "怡和大廈, 干諾道中",
-        "stopNameEn": "Jardine House, Connaught Road Central",
-        "scheduledEtaTs": 1796583908000,
-        "actualArrivalTs": 1796584039490,
-        "cumulativeMins": 52,
-        "status": "已到站"
-      },
-      "29": {
-        "seq": 29,
-        "stopName": "金鐘 - 力寶中心, 紅棉路",
-        "stopNameEn": "Admiralty - Lippo Centre, Cotton Tree Drive",
-        "scheduledEtaTs": 1796583970000,
-        "actualArrivalTs": 1796584199078,
-        "cumulativeMins": 55,
-        "status": "已到站"
-      },
-      "30": {
-        "seq": 30,
-        "stopName": "金鐘 - 統一中心, 金鐘道",
-        "stopNameEn": "Admiralty - United Centre, Queensway",
-        "scheduledEtaTs": 1796583998000,
-        "actualArrivalTs": 1796584251585,
-        "cumulativeMins": 56,
-        "status": "已到站"
-      },
-      "31": {
-        "seq": 31,
-        "stopName": "軍器廠街, 軒尼詩道",
-        "stopNameEn": "Arsenal Street, Hennessy Road",
-        "scheduledEtaTs": 1796584040000,
-        "actualArrivalTs": 1796584304876,
-        "cumulativeMins": 57,
-        "status": "已到站"
-      },
-      "32": {
-        "seq": 32,
-        "stopName": "菲林明道, 軒尼詩道",
-        "stopNameEn": "Fleming Road, Hennessy Road",
-        "scheduledEtaTs": 1796584089000,
-        "actualArrivalTs": 1796584410181,
-        "cumulativeMins": 59,
-        "status": "已到站"
-      },
-      "33": {
-        "seq": 33,
-        "stopName": "杜老誌道, 軒尼詩道",
-        "stopNameEn": "Tonnochy Road, Hennessy Road",
-        "scheduledEtaTs": 1796584166000,
-        "actualArrivalTs": 1796584520487,
-        "cumulativeMins": 60,
-        "status": "已到站"
-      },
-      "34": {
-        "seq": 34,
-        "stopName": "銅鑼灣 - 崇光百貨, 軒尼詩道",
-        "stopNameEn": "Causeway Bay - Sogo Department Store, Hennessy Road",
-        "scheduledEtaTs": 1796584289000,
-        "actualArrivalTs": 1796584632984,
-        "cumulativeMins": 62,
-        "status": "已到站"
-      },
-      "35": {
-        "seq": 35,
-        "stopName": "聖保祿醫院, 銅鑼灣道",
-        "stopNameEn": "St. Paul's Hospital, Tung Lo Wan Road",
-        "scheduledEtaTs": 1796584450000,
-        "actualArrivalTs": 1796584692000,
-        "cumulativeMins": 63,
-        "status": "已到站"
-      },
-      "36": {
-        "seq": 36,
-        "stopName": "銅鑼灣 (摩頓台)",
-        "stopNameEn": "Causeway Bay (Moreton Terrace)",
-        "scheduledEtaTs": 1796584501000,
-        "actualArrivalTs": 1796584739287,
-        "cumulativeMins": 64,
-        "status": "已到站"
-      }
-    }
-  },
-  "KMB_NA33_outbound_1_DEP_1796581044685": {
-    "tripId": "KMB_NA33_outbound_1_DEP_1796581044685",
-    "routeKeyPrefix": "KMB_NA33_outbound_1",
-    "date": "2026-12-07",
-    "operator": "KMB",
-    "route": "NA33",
-    "dirParam": "outbound",
-    "destTc": "屯門(富泰邨)",
-    "destEn": "TUEN MUN (FU TAI ESTATE)",
-    "departureTs": 1796581044685,
-    "departureTimeStr": "02:17:24",
-    "isEstimatedDep": false,
-    "stops": {
-      "1": {
-        "seq": 1,
-        "stopName": "國泰城",
-        "stopNameEn": "CATHAY CITY",
-        "scheduledEtaTs": 1796580900000,
-        "actualArrivalTs": 1796581044685,
-        "cumulativeMins": 0,
-        "status": "已由總站開出"
-      },
-      "2": {
-        "seq": 2,
-        "stopName": "機場地面運輸中心",
-        "stopNameEn": "AIRPORT (GTC)",
-        "scheduledEtaTs": 1796581168000,
-        "actualArrivalTs": 1796581354677,
-        "cumulativeMins": 5,
-        "status": "已到站"
-      },
-      "3": {
-        "seq": 3,
-        "stopName": "港珠澳大橋香港口岸",
-        "stopNameEn": "HZMB HONG KONG PORT",
-        "scheduledEtaTs": 1796581621000,
-        "actualArrivalTs": 1796581867080,
-        "cumulativeMins": 14,
-        "status": "已到站"
-      },
-      "4": {
-        "seq": 4,
-        "stopName": "屯門赤鱲角隧道轉車站",
-        "stopNameEn": "TUEN MUN CHEK LAP KOK TUNNEL BBI",
-        "scheduledEtaTs": 1796582194000,
-        "actualArrivalTs": 1796582442587,
-        "cumulativeMins": 23,
-        "status": "已到站"
-      },
-      "5": {
-        "seq": 5,
-        "stopName": "蝴蝶灣",
-        "stopNameEn": "BUTTERFLY BEACH",
-        "scheduledEtaTs": 1796582334000,
-        "actualArrivalTs": 1796582547686,
-        "cumulativeMins": 25,
-        "status": "已到站"
-      },
-      "6": {
-        "seq": 6,
-        "stopName": "蝴蝶站",
-        "stopNameEn": "BUTTERFLY STATION",
-        "scheduledEtaTs": 1796582398000,
-        "actualArrivalTs": 1796582599089,
-        "cumulativeMins": 26,
-        "status": "已到站"
-      },
-      "7": {
-        "seq": 7,
-        "stopName": "新屯門中心",
-        "stopNameEn": "SUN TUEN MUN CENTRE",
-        "scheduledEtaTs": 1796582476000,
-        "actualArrivalTs": 1796582702385,
-        "cumulativeMins": 28,
-        "status": "已到站"
-      },
-      "8": {
-        "seq": 8,
-        "stopName": "龍門站",
-        "stopNameEn": "LUNG MUN STATION",
-        "scheduledEtaTs": 1796582561000,
-        "actualArrivalTs": 1796582702385,
-        "cumulativeMins": 28,
-        "status": "已到站"
-      },
-      "9": {
-        "seq": 9,
-        "stopName": "豐景園",
-        "stopNameEn": "GOODVIEW GARDEN",
-        "scheduledEtaTs": 1796582729000,
-        "actualArrivalTs": 1796582930680,
-        "cumulativeMins": 31,
-        "status": "已到站"
-      },
-      "10": {
-        "seq": 10,
-        "stopName": "翠寧花園",
-        "stopNameEn": "TSUI NING GARDEN",
-        "scheduledEtaTs": 1796582771000,
-        "actualArrivalTs": 1796582930680,
-        "cumulativeMins": 31,
-        "status": "已到站"
-      },
-      "11": {
-        "seq": 11,
-        "stopName": "友愛邨",
-        "stopNameEn": "YAU OI ESTATE",
-        "scheduledEtaTs": 1796582906000,
-        "actualArrivalTs": 1796583034777,
-        "cumulativeMins": 33,
-        "status": "已到站"
-      },
-      "12": {
-        "seq": 12,
-        "stopName": "屯門公園",
-        "stopNameEn": "TUEN MUN PARK",
-        "scheduledEtaTs": 1796582965000,
-        "actualArrivalTs": 1796583139980,
-        "cumulativeMins": 35,
-        "status": "已到站"
-      },
-      "13": {
-        "seq": 13,
-        "stopName": "屯門站總站",
-        "stopNameEn": "TUEN MUN STATION BUS TERMINUS",
-        "scheduledEtaTs": 1796583063000,
-        "actualArrivalTs": 1796583191678,
-        "cumulativeMins": 36,
-        "status": "已到站"
-      },
-      "14": {
-        "seq": 14,
-        "stopName": "屯門消防局",
-        "stopNameEn": "TUEN MUN FIRE STATION",
-        "scheduledEtaTs": 1796583249000,
-        "actualArrivalTs": 1796583398382,
-        "cumulativeMins": 39,
-        "status": "已到站"
-      },
-      "15": {
-        "seq": 15,
-        "stopName": "鳴琴站",
-        "stopNameEn": "MING KUM STATION",
-        "scheduledEtaTs": 1796583325000,
-        "actualArrivalTs": 1796583501589,
-        "cumulativeMins": 41,
-        "status": "已到站"
-      },
-      "16": {
-        "seq": 16,
-        "stopName": "中電",
-        "stopNameEn": "CHINA LIGHT BUILDING",
-        "scheduledEtaTs": 1796583456000,
-        "actualArrivalTs": 1796583612574,
-        "cumulativeMins": 43,
-        "status": "已到站"
-      },
-      "17": {
-        "seq": 17,
-        "stopName": "台山小學",
-        "stopNameEn": "TOI SHAN PRIMARY SCHOOL",
-        "scheduledEtaTs": 1796583548000,
-        "actualArrivalTs": 1796583665582,
-        "cumulativeMins": 44,
-        "status": "已到站"
-      },
-      "18": {
-        "seq": 18,
-        "stopName": "大興體育館",
-        "stopNameEn": "TAI HING SPORTS CENTRE",
-        "scheduledEtaTs": 1796583635000,
-        "actualArrivalTs": 1796583773989,
-        "cumulativeMins": 45,
-        "status": "已到站"
-      },
-      "19": {
-        "seq": 19,
-        "stopName": "建生邨樂生樓",
-        "stopNameEn": "LOK SANG HOUSE, KIN SANG ESTATE",
-        "scheduledEtaTs": 1796583704000,
-        "actualArrivalTs": 1796583933179,
-        "cumulativeMins": 48,
-        "status": "已到站"
-      },
-      "20": {
-        "seq": 20,
-        "stopName": "新圍苑",
-        "stopNameEn": "SAN WAI COURT",
-        "scheduledEtaTs": 1796583772000,
-        "actualArrivalTs": 1796583933179,
-        "cumulativeMins": 48,
-        "status": "已到站"
-      },
-      "21": {
-        "seq": 21,
-        "stopName": "兆邦苑",
-        "stopNameEn": "SIU PONG COURT",
-        "scheduledEtaTs": 1796583865000,
-        "actualArrivalTs": 1796584039490,
-        "cumulativeMins": 50,
-        "status": "已到站"
-      },
-      "22": {
-        "seq": 22,
-        "stopName": "寶田轉車站 - 寶田",
-        "stopNameEn": "PO TIN BBI - PO TIN",
-        "scheduledEtaTs": 1796583951000,
-        "actualArrivalTs": 1796584144080,
-        "cumulativeMins": 52,
-        "status": "已到站"
-      },
-      "23": {
-        "seq": 23,
-        "stopName": "和田邨",
-        "stopNameEn": "WO TIN ESTATE",
-        "scheduledEtaTs": 1796584130000,
-        "actualArrivalTs": 1796584199078,
-        "cumulativeMins": 53,
-        "status": "已到站"
-      },
-      "24": {
-        "seq": 24,
-        "stopName": "NOVO LAND",
-        "stopNameEn": "NOVO LAND",
-        "scheduledEtaTs": 1796584224000,
-        "actualArrivalTs": 1796584304876,
-        "cumulativeMins": 54,
-        "status": "已到站"
-      },
-      "25": {
-        "seq": 25,
-        "stopName": "紫田村",
-        "stopNameEn": "TSZ TIN TSUEN",
-        "scheduledEtaTs": 1796584295000,
-        "actualArrivalTs": 1796584438784,
-        "cumulativeMins": 57,
-        "status": "已到站"
-      },
-      "26": {
-        "seq": 26,
-        "stopName": "欣田邨",
-        "stopNameEn": "YAN TIN ESTATE",
-        "scheduledEtaTs": 1796584372000,
-        "actualArrivalTs": 1796584495475,
-        "cumulativeMins": 58,
-        "status": "已到站"
-      },
-      "27": {
-        "seq": 27,
-        "stopName": "五柳路",
-        "stopNameEn": "NG LAU ROAD",
-        "scheduledEtaTs": 1796584457000,
-        "actualArrivalTs": 1796584495475,
-        "cumulativeMins": 58,
-        "status": "已到站"
-      },
-      "28": {
-        "seq": 28,
-        "stopName": "富泰邨",
-        "stopNameEn": "FU TAI ESTATE",
-        "scheduledEtaTs": 1796584560000,
-        "actualArrivalTs": 1796584632984,
-        "cumulativeMins": 60,
-        "status": "已到站"
-      },
-      "29": {
-        "seq": 29,
-        "stopName": "聚康山莊",
-        "stopNameEn": "BENEVILLE",
-        "scheduledEtaTs": 1796584612000,
-        "actualArrivalTs": 1796584632984,
-        "cumulativeMins": 60,
-        "status": "已到站"
-      },
-      "30": {
-        "seq": 30,
-        "stopName": "富泰邨總站",
-        "stopNameEn": "FU TAI ESTATE BUS TERMINUS",
-        "scheduledEtaTs": 1796584698000,
-        "actualArrivalTs": 1796584768289,
-        "cumulativeMins": 62,
-        "status": "已到站"
-      }
-    }
-  },
   "CTB_N962_inbound_1_DEP_1796581800000": {
     "tripId": "CTB_N962_inbound_1_DEP_1796581800000",
     "routeKeyPrefix": "CTB_N962_inbound_1",
@@ -43907,36 +42587,36 @@
         "stopName": "美樂花園, 湖翠路",
         "stopNameEn": "Melody Garden, Wu Chui Road",
         "scheduledEtaTs": 1796751878000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 67,
+        "status": "已到站"
       },
       "33": {
         "seq": 33,
         "stopName": "兆山苑, 龍門路",
         "stopNameEn": "Siu Shan Court, Lung Mun Road",
         "scheduledEtaTs": 1796751953000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752361092,
+        "cumulativeMins": 68,
+        "status": "已到站"
       },
       "34": {
         "seq": 34,
         "stopName": "新屯門中心, 龍門路",
         "stopNameEn": "Sun Tuen Mun Centre, Lung Mun Road",
         "scheduledEtaTs": 1796751994000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 69,
+        "status": "已到站"
       },
       "35": {
         "seq": 35,
         "stopName": "龍門居",
         "stopNameEn": "Lung Mun Oasis",
         "scheduledEtaTs": 1796752152000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752558689,
+        "cumulativeMins": 71,
+        "status": "已到站"
       }
     }
   },
@@ -44255,9 +42935,9 @@
         "stopName": "屯門公路轉車站",
         "stopNameEn": "TUEN MUN ROAD BBI",
         "scheduledEtaTs": 1796751667000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 69,
+        "status": "已到站"
       }
     }
   },
@@ -44522,27 +43202,27 @@
         "stopName": "富泰邨",
         "stopNameEn": "FU TAI ESTATE",
         "scheduledEtaTs": 1796752278000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 63,
+        "status": "已到站"
       },
       "29": {
         "seq": 29,
         "stopName": "聚康山莊",
         "stopNameEn": "BENEVILLE",
         "scheduledEtaTs": 1796752341000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 65,
+        "status": "已到站"
       },
       "30": {
         "seq": 30,
         "stopName": "富泰邨總站",
         "stopNameEn": "FU TAI ESTATE BUS TERMINUS",
         "scheduledEtaTs": 1796752449000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753007083,
+        "cumulativeMins": 75,
+        "status": "已到站"
       }
     }
   },
@@ -44915,72 +43595,72 @@
         "stopName": "黃金泳灘, 青山公路",
         "stopNameEn": "Golden Beach, Castle Peak Road",
         "scheduledEtaTs": 1796753288000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 62,
+        "status": "已到站"
       },
       "41": {
         "seq": 41,
         "stopName": "咖啡灣, 青山公路",
         "stopNameEn": "Cafeteria Beach, Castle Peak Road",
         "scheduledEtaTs": 1796753358000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 62,
+        "status": "已到站"
       },
       "42": {
         "seq": 42,
         "stopName": "碧翠花園, 青山公路",
         "stopNameEn": "Bayview Terrace, Castle Peak Road",
         "scheduledEtaTs": 1796753390000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752361092,
+        "cumulativeMins": 63,
+        "status": "已到站"
       },
       "43": {
         "seq": 43,
         "stopName": "青山灣泳灘, 青山公路",
         "stopNameEn": "Castle Peak Beach, Castle Peak Road",
         "scheduledEtaTs": 1796753414000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752361092,
+        "cumulativeMins": 63,
+        "status": "已到站"
       },
       "44": {
         "seq": 44,
         "stopName": "三聖邨, 青山公路",
         "stopNameEn": "Sam Shing Estate, Castle Peak Road",
         "scheduledEtaTs": 1796753430000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752361092,
+        "cumulativeMins": 63,
+        "status": "已到站"
       },
       "45": {
         "seq": 45,
         "stopName": "屯門兆麟政府綜合大樓, 青山公路",
         "stopNameEn": "Tuen Mun Siu Lun Government Complex, Castle Peak Road",
         "scheduledEtaTs": 1796753444000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 64,
+        "status": "已到站"
       },
       "46": {
         "seq": 46,
         "stopName": "青善遊樂場, 青山公路",
         "stopNameEn": "Tsing Sin Playground, Castle Peak Road",
         "scheduledEtaTs": 1796753479000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752483983,
+        "cumulativeMins": 65,
+        "status": "已到站"
       },
       "47": {
         "seq": 47,
         "stopName": "置樂花園, 青山公路",
         "stopNameEn": "Chi Lok Fa Yuen, Castle Peak Road",
         "scheduledEtaTs": 1796753524000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752558689,
+        "cumulativeMins": 66,
+        "status": "已到站"
       }
     }
   },
@@ -45254,72 +43934,72 @@
         "stopName": "昌榮路迴旋處",
         "stopNameEn": "CHEUNG WING ROAD GYRATORY",
         "scheduledEtaTs": 1796752727000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 52,
+        "status": "已到站"
       },
       "30": {
         "seq": 30,
         "stopName": "葵俊苑",
         "stopNameEn": "KWAI CHUN COURT",
         "scheduledEtaTs": 1796752821000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752361092,
+        "cumulativeMins": 53,
+        "status": "已到站"
       },
       "31": {
         "seq": 31,
         "stopName": "新葵興花園",
         "stopNameEn": "SUN KWAI HING GARDENS",
         "scheduledEtaTs": 1796752858000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 54,
+        "status": "已到站"
       },
       "32": {
         "seq": 32,
         "stopName": "葵芳邨",
         "stopNameEn": "KWAI FONG ESTATE",
         "scheduledEtaTs": 1796752882000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752483983,
+        "cumulativeMins": 55,
+        "status": "已到站"
       },
       "33": {
         "seq": 33,
         "stopName": "葵涌道荔景邨",
         "stopNameEn": "LAI KING ESTATE KWAI CHUNG ROAD",
         "scheduledEtaTs": 1796753021000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752630486,
+        "cumulativeMins": 57,
+        "status": "已到站"
       },
       "34": {
         "seq": 34,
         "stopName": "葵涌交滙處",
         "stopNameEn": "KWAI CHUNG INTERCHANGE",
         "scheduledEtaTs": 1796753162000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752747782,
+        "cumulativeMins": 59,
+        "status": "已到站"
       },
       "35": {
         "seq": 35,
         "stopName": "美孚轉車站",
         "stopNameEn": "MEI FOO BBI",
         "scheduledEtaTs": 1796753243000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752889980,
+        "cumulativeMins": 61,
+        "status": "已到站"
       },
       "36": {
         "seq": 36,
         "stopName": "美孚巴士總站",
         "stopNameEn": "MEI FOO BUS TERMINUS",
         "scheduledEtaTs": 1796753262000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752889980,
+        "cumulativeMins": 61,
+        "status": "已到站"
       }
     }
   },
@@ -45557,126 +44237,126 @@
         "stopName": "寶田轉車站 - 盈豐園",
         "stopNameEn": "PO TIN BBI - GOODRICH GARDEN",
         "scheduledEtaTs": 1796752231000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752330491,
+        "cumulativeMins": 52,
+        "status": "已到站"
       },
       "26": {
         "seq": 26,
         "stopName": "田景邨田樂樓",
         "stopNameEn": "TIN LOK HOUSE TIN KING ESTATE",
         "scheduledEtaTs": 1796752321000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 54,
+        "status": "已到站"
       },
       "27": {
         "seq": 27,
         "stopName": "田景邨田裕樓",
         "stopNameEn": "TIN YUE HOUSE TIN KING ESTATE",
         "scheduledEtaTs": 1796752387000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752483983,
+        "cumulativeMins": 55,
+        "status": "已到站"
       },
       "28": {
         "seq": 28,
         "stopName": "石排站",
         "stopNameEn": "SHEK PAI STATION",
         "scheduledEtaTs": 1796752490000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752558689,
+        "cumulativeMins": 56,
+        "status": "已到站"
       },
       "29": {
         "seq": 29,
         "stopName": "鳴琴站",
         "stopNameEn": "MING KUM STATION",
         "scheduledEtaTs": 1796752601000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752706079,
+        "cumulativeMins": 58,
+        "status": "已到站"
       },
       "30": {
         "seq": 30,
         "stopName": "青雲站",
         "stopNameEn": "TSING WUN STATION",
         "scheduledEtaTs": 1796752659000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752777981,
+        "cumulativeMins": 60,
+        "status": "已到站"
       },
       "31": {
         "seq": 31,
         "stopName": "聖彼得堂",
         "stopNameEn": "ST. PETER CHURCH",
         "scheduledEtaTs": 1796752691000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752817075,
+        "cumulativeMins": 60,
+        "status": "已到站"
       },
       "32": {
         "seq": 32,
         "stopName": "富健花園",
         "stopNameEn": "GLORIOUS GARDEN",
         "scheduledEtaTs": 1796752791000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752889980,
+        "cumulativeMins": 61,
+        "status": "已到站"
       },
       "33": {
         "seq": 33,
         "stopName": "新屯門中心",
         "stopNameEn": "SUN TUEN MUN CENTRE",
         "scheduledEtaTs": 1796752821000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752921485,
+        "cumulativeMins": 62,
+        "status": "已到站"
       },
       "34": {
         "seq": 34,
         "stopName": "兆山苑柳景閣",
         "stopNameEn": "LAU KING HOUSE SIU SHAN COURT",
         "scheduledEtaTs": 1796752883000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752995083,
+        "cumulativeMins": 63,
+        "status": "已到站"
       },
       "35": {
         "seq": 35,
         "stopName": "蝴蝶邨蝶心樓",
         "stopNameEn": "TIP SUM HOUSE BUTTERFLY ESTATE",
         "scheduledEtaTs": 1796752976000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753071582,
+        "cumulativeMins": 65,
+        "status": "已到站"
       },
       "36": {
         "seq": 36,
         "stopName": "湖景邨湖碧樓",
         "stopNameEn": "WU PIK HOUSE WU KING ESTATE",
         "scheduledEtaTs": 1796753013000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753071582,
+        "cumulativeMins": 65,
+        "status": "已到站"
       },
       "37": {
         "seq": 37,
         "stopName": "屯門碼頭(兆禧苑)",
         "stopNameEn": "TUEN MUN PIER HEAD(SIU HEI COURT)",
         "scheduledEtaTs": 1796753079000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753112074,
+        "cumulativeMins": 65,
+        "status": "已到站"
       },
       "38": {
         "seq": 38,
         "stopName": "屯門碼頭總站",
         "stopNameEn": "TUEN MUN PIER HEAD B/T",
         "scheduledEtaTs": 1796753244000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753777975,
+        "cumulativeMins": 76,
+        "status": "已到站"
       }
     }
   },
@@ -46067,153 +44747,153 @@
         "stopName": "龍珠島",
         "stopNameEn": "PEARL ISLAND",
         "scheduledEtaTs": 1796751922000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752330491,
+        "cumulativeMins": 45,
+        "status": "已到站"
       },
       "43": {
         "seq": 43,
         "stopName": "愛琴海岸",
         "stopNameEn": "AEGEAN COAST",
         "scheduledEtaTs": 1796752007000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752361092,
+        "cumulativeMins": 46,
+        "status": "已到站"
       },
       "44": {
         "seq": 44,
         "stopName": "掃管笏變電站",
         "stopNameEn": "SO KWUN WAT SUB-STATION",
         "scheduledEtaTs": 1796752051000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "45": {
         "seq": 45,
         "stopName": "星堤",
         "stopNameEn": "AVIGNON",
         "scheduledEtaTs": 1796752089000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "46": {
         "seq": 46,
         "stopName": "掃管笏路88 號",
         "stopNameEn": "88 SO KWUN WAT ROAD",
         "scheduledEtaTs": 1796752139000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752483983,
+        "cumulativeMins": 48,
+        "status": "已到站"
       },
       "47": {
         "seq": 47,
         "stopName": "掃管笏",
         "stopNameEn": "SO KWUN WAT",
         "scheduledEtaTs": 1796752202000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752558689,
+        "cumulativeMins": 49,
+        "status": "已到站"
       },
       "48": {
         "seq": 48,
         "stopName": "掃管笏路",
         "stopNameEn": "SO KWUN WAT ROAD",
         "scheduledEtaTs": 1796752239000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752599883,
+        "cumulativeMins": 50,
+        "status": "已到站"
       },
       "49": {
         "seq": 49,
         "stopName": "星堤",
         "stopNameEn": "AVIGNON",
         "scheduledEtaTs": 1796752276000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752671384,
+        "cumulativeMins": 51,
+        "status": "已到站"
       },
       "50": {
         "seq": 50,
         "stopName": "管翠路",
         "stopNameEn": "KWUN CHUI ROAD",
         "scheduledEtaTs": 1796752293000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752671384,
+        "cumulativeMins": 51,
+        "status": "已到站"
       },
       "51": {
         "seq": 51,
         "stopName": "愛琴海岸",
         "stopNameEn": "AEGEAN COAST",
         "scheduledEtaTs": 1796752335000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752747782,
+        "cumulativeMins": 52,
+        "status": "已到站"
       },
       "52": {
         "seq": 52,
         "stopName": "香港黃金海岸",
         "stopNameEn": "HONG KONG GOLD COAST",
         "scheduledEtaTs": 1796752385000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752747782,
+        "cumulativeMins": 52,
+        "status": "已到站"
       },
       "53": {
         "seq": 53,
         "stopName": "黃金泳灘",
         "stopNameEn": "GOLDEN BEACH",
         "scheduledEtaTs": 1796752420000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752777981,
+        "cumulativeMins": 53,
+        "status": "已到站"
       },
       "54": {
         "seq": 54,
         "stopName": "咖啡灣",
         "stopNameEn": "CAFETERIA BEACH",
         "scheduledEtaTs": 1796752486000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752817075,
+        "cumulativeMins": 53,
+        "status": "已到站"
       },
       "55": {
         "seq": 55,
         "stopName": "碧翠花園",
         "stopNameEn": "BAYVIEW TERRACE",
         "scheduledEtaTs": 1796752516000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752889980,
+        "cumulativeMins": 55,
+        "status": "已到站"
       },
       "56": {
         "seq": 56,
         "stopName": "青山灣碼頭",
         "stopNameEn": "CASTLE PEAK PIER",
         "scheduledEtaTs": 1796752538000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752889980,
+        "cumulativeMins": 55,
+        "status": "已到站"
       },
       "57": {
         "seq": 57,
         "stopName": "三聖邨",
         "stopNameEn": "SAM SHING ESTATE",
         "scheduledEtaTs": 1796752562000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752889980,
+        "cumulativeMins": 55,
+        "status": "已到站"
       },
       "58": {
         "seq": 58,
         "stopName": "三聖總站",
         "stopNameEn": "SAM SHING BUS TERMINUS",
         "scheduledEtaTs": 1796752599000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752889980,
+        "cumulativeMins": 55,
+        "status": "已到站"
       }
     }
   },
@@ -46352,153 +45032,153 @@
         "stopName": "屯門消防局",
         "stopNameEn": "TUEN MUN FIRE STATION",
         "scheduledEtaTs": 1796752076000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 45,
+        "status": "已到站"
       },
       "15": {
         "seq": 15,
         "stopName": "鳴琴站",
         "stopNameEn": "MING KUM STATION",
         "scheduledEtaTs": 1796752146000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "16": {
         "seq": 16,
         "stopName": "中電",
         "stopNameEn": "CHINA LIGHT BUILDING",
         "scheduledEtaTs": 1796752277000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752558689,
+        "cumulativeMins": 49,
+        "status": "已到站"
       },
       "17": {
         "seq": 17,
         "stopName": "台山小學",
         "stopNameEn": "TOI SHAN PRIMARY SCHOOL",
         "scheduledEtaTs": 1796752378000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752630486,
+        "cumulativeMins": 50,
+        "status": "已到站"
       },
       "18": {
         "seq": 18,
         "stopName": "大興體育館",
         "stopNameEn": "TAI HING SPORTS CENTRE",
         "scheduledEtaTs": 1796752473000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752777981,
+        "cumulativeMins": 53,
+        "status": "已到站"
       },
       "19": {
         "seq": 19,
         "stopName": "建生邨樂生樓",
         "stopNameEn": "LOK SANG HOUSE, KIN SANG ESTATE",
         "scheduledEtaTs": 1796752568000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752889980,
+        "cumulativeMins": 54,
+        "status": "已到站"
       },
       "20": {
         "seq": 20,
         "stopName": "新圍苑",
         "stopNameEn": "SAN WAI COURT",
         "scheduledEtaTs": 1796752681000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752995083,
+        "cumulativeMins": 56,
+        "status": "已到站"
       },
       "21": {
         "seq": 21,
         "stopName": "兆邦苑",
         "stopNameEn": "SIU PONG COURT",
         "scheduledEtaTs": 1796752861000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753071582,
+        "cumulativeMins": 58,
+        "status": "已到站"
       },
       "22": {
         "seq": 22,
         "stopName": "寶田轉車站 - 寶田",
         "stopNameEn": "PO TIN BBI - PO TIN",
         "scheduledEtaTs": 1796752971000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753112074,
+        "cumulativeMins": 58,
+        "status": "已到站"
       },
       "23": {
         "seq": 23,
         "stopName": "和田邨",
         "stopNameEn": "WO TIN ESTATE",
         "scheduledEtaTs": 1796753157000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753294483,
+        "cumulativeMins": 61,
+        "status": "已到站"
       },
       "24": {
         "seq": 24,
         "stopName": "NOVO LAND",
         "stopNameEn": "NOVO LAND",
         "scheduledEtaTs": 1796753203000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 63,
+        "status": "已到站"
       },
       "25": {
         "seq": 25,
         "stopName": "紫田村",
         "stopNameEn": "TSZ TIN TSUEN",
         "scheduledEtaTs": 1796753271000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753480987,
+        "cumulativeMins": 64,
+        "status": "已到站"
       },
       "26": {
         "seq": 26,
         "stopName": "欣田邨",
         "stopNameEn": "YAN TIN ESTATE",
         "scheduledEtaTs": 1796753348000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753560783,
+        "cumulativeMins": 66,
+        "status": "已到站"
       },
       "27": {
         "seq": 27,
         "stopName": "五柳路",
         "stopNameEn": "NG LAU ROAD",
         "scheduledEtaTs": 1796753434000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753631085,
+        "cumulativeMins": 67,
+        "status": "已到站"
       },
       "28": {
         "seq": 28,
         "stopName": "富泰邨",
         "stopNameEn": "FU TAI ESTATE",
         "scheduledEtaTs": 1796753540000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753814976,
+        "cumulativeMins": 70,
+        "status": "已到站"
       },
       "29": {
         "seq": 29,
         "stopName": "聚康山莊",
         "stopNameEn": "BENEVILLE",
         "scheduledEtaTs": 1796753595000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753895884,
+        "cumulativeMins": 71,
+        "status": "已到站"
       },
       "30": {
         "seq": 30,
         "stopName": "富泰邨總站",
         "stopNameEn": "FU TAI ESTATE BUS TERMINUS",
         "scheduledEtaTs": 1796753746000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753895884,
+        "cumulativeMins": 71,
+        "status": "已到站"
       }
     }
   },
@@ -46682,261 +45362,261 @@
         "stopName": "青龍頭村, 青山公路",
         "stopNameEn": "Tsing Lung Tau Tsuen, Castle Peak Road",
         "scheduledEtaTs": 1796752227000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 42,
+        "status": "已到站"
       },
       "20": {
         "seq": 20,
         "stopName": "豪景花園, 青山公路",
         "stopNameEn": "Hong Kong Garden, Castle Peak Road",
         "scheduledEtaTs": 1796752249000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 42,
+        "status": "已到站"
       },
       "21": {
         "seq": 21,
         "stopName": "豪景花園商場, 青山公路",
         "stopNameEn": "Hong Kong Garden Commercial Complex, Castle Peak Road",
         "scheduledEtaTs": 1796752263000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 42,
+        "status": "已到站"
       },
       "22": {
         "seq": 22,
         "stopName": "御天峰, 青山公路",
         "stopNameEn": "Vista Cliff, Castle Peak Road",
         "scheduledEtaTs": 1796752307000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752361092,
+        "cumulativeMins": 43,
+        "status": "已到站"
       },
       "23": {
         "seq": 23,
         "stopName": "御海峰, 青山公路",
         "stopNameEn": "Vista Cove, Castle Peak Road",
         "scheduledEtaTs": 1796752326000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752361092,
+        "cumulativeMins": 43,
+        "status": "已到站"
       },
       "24": {
         "seq": 24,
         "stopName": "嘉龍村, 青山公路",
         "stopNameEn": "Ka Loon Tsuen, Castle Peak Road",
         "scheduledEtaTs": 1796752361000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 44,
+        "status": "已到站"
       },
       "25": {
         "seq": 25,
         "stopName": "屯門公路巴士轉乘站(下層), 青山公路",
         "stopNameEn": "Tuen Mun Road Bus-Bus Interchange (Lower Level), Castle Peak Road",
         "scheduledEtaTs": 1796752478000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752558689,
+        "cumulativeMins": 46,
+        "status": "已到站"
       },
       "26": {
         "seq": 26,
         "stopName": "大欖涌, 青山公路",
         "stopNameEn": "Tai Lam Chung, Castle Peak Road",
         "scheduledEtaTs": 1796752548000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752558689,
+        "cumulativeMins": 46,
+        "status": "已到站"
       },
       "27": {
         "seq": 27,
         "stopName": "小欖, 青山公路",
         "stopNameEn": "Siu Lam, Castle Peak Road",
         "scheduledEtaTs": 1796752632000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752630486,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "28": {
         "seq": 28,
         "stopName": "澄麗路, 青山公路",
         "stopNameEn": "Ching Lai Road, Castle Peak Road",
         "scheduledEtaTs": 1796752676000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752706079,
+        "cumulativeMins": 48,
+        "status": "已到站"
       },
       "29": {
         "seq": 29,
         "stopName": "小欖村, 青山公路",
         "stopNameEn": "Siu Lam Tsuen, Castle Peak Road",
         "scheduledEtaTs": 1796752697000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752706079,
+        "cumulativeMins": 48,
+        "status": "已到站"
       },
       "30": {
         "seq": 30,
         "stopName": "小欖新村, 青山公路",
         "stopNameEn": "Siu Lam San Tsuen, Castle Peak Road",
         "scheduledEtaTs": 1796752724000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752706079,
+        "cumulativeMins": 48,
+        "status": "已到站"
       },
       "31": {
         "seq": 31,
         "stopName": "愛琴灣, 青山公路",
         "stopNameEn": "The Aegean, Castle Peak Road",
         "scheduledEtaTs": 1796752755000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752777981,
+        "cumulativeMins": 50,
+        "status": "已到站"
       },
       "32": {
         "seq": 32,
         "stopName": "小秀村, 青山公路",
         "stopNameEn": "Siu Sau Tsuen, Castle Peak Road",
         "scheduledEtaTs": 1796752779000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752777981,
+        "cumulativeMins": 50,
+        "status": "已到站"
       },
       "33": {
         "seq": 33,
         "stopName": "龍珠島, 青山公路",
         "stopNameEn": "Pearl Island, Castle Peak Road",
         "scheduledEtaTs": 1796752814000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752777981,
+        "cumulativeMins": 50,
+        "status": "已到站"
       },
       "34": {
         "seq": 34,
         "stopName": "愛琴海岸, 掃管笏路",
         "stopNameEn": "Aegean Coast, So Kwun Wat Road",
         "scheduledEtaTs": 1796752900000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752848075,
+        "cumulativeMins": 51,
+        "status": "已到站"
       },
       "35": {
         "seq": 35,
         "stopName": "掃管笏變電站, 掃管笏路",
         "stopNameEn": "So Kwun Wat Sub-station, So Kwun Wat Road",
         "scheduledEtaTs": 1796752933000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752921485,
+        "cumulativeMins": 52,
+        "status": "已到站"
       },
       "36": {
         "seq": 36,
         "stopName": "星堤, 掃管笏路",
         "stopNameEn": "Avignon, So Kwun Wat Road",
         "scheduledEtaTs": 1796752974000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752921485,
+        "cumulativeMins": 52,
+        "status": "已到站"
       },
       "37": {
         "seq": 37,
         "stopName": "上源, 掃管笏路",
         "stopNameEn": "LEPONT, So Kwun Wat Road",
         "scheduledEtaTs": 1796753006000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752924000,
+        "cumulativeMins": 52,
+        "status": "已到站"
       },
       "38": {
         "seq": 38,
         "stopName": "掃管笏",
         "stopNameEn": "So Kwun Wat",
         "scheduledEtaTs": 1796753037000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752995083,
+        "cumulativeMins": 53,
+        "status": "已到站"
       },
       "39": {
         "seq": 39,
         "stopName": "香港黃金海岸, 青山公路",
         "stopNameEn": "Hong Kong Gold Coast, Castle Peak Road",
         "scheduledEtaTs": 1796753255000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753142784,
+        "cumulativeMins": 56,
+        "status": "已到站"
       },
       "40": {
         "seq": 40,
         "stopName": "黃金泳灘, 青山公路",
         "stopNameEn": "Golden Beach, Castle Peak Road",
         "scheduledEtaTs": 1796753288000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753213785,
+        "cumulativeMins": 57,
+        "status": "已到站"
       },
       "41": {
         "seq": 41,
         "stopName": "咖啡灣, 青山公路",
         "stopNameEn": "Cafeteria Beach, Castle Peak Road",
         "scheduledEtaTs": 1796753358000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753294483,
+        "cumulativeMins": 58,
+        "status": "已到站"
       },
       "42": {
         "seq": 42,
         "stopName": "碧翠花園, 青山公路",
         "stopNameEn": "Bayview Terrace, Castle Peak Road",
         "scheduledEtaTs": 1796753390000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 60,
+        "status": "已到站"
       },
       "43": {
         "seq": 43,
         "stopName": "青山灣泳灘, 青山公路",
         "stopNameEn": "Castle Peak Beach, Castle Peak Road",
         "scheduledEtaTs": 1796753414000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 60,
+        "status": "已到站"
       },
       "44": {
         "seq": 44,
         "stopName": "三聖邨, 青山公路",
         "stopNameEn": "Sam Shing Estate, Castle Peak Road",
         "scheduledEtaTs": 1796753430000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753442278,
+        "cumulativeMins": 61,
+        "status": "已到站"
       },
       "45": {
         "seq": 45,
         "stopName": "屯門兆麟政府綜合大樓, 青山公路",
         "stopNameEn": "Tuen Mun Siu Lun Government Complex, Castle Peak Road",
         "scheduledEtaTs": 1796753444000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753515082,
+        "cumulativeMins": 62,
+        "status": "已到站"
       },
       "46": {
         "seq": 46,
         "stopName": "青善遊樂場, 青山公路",
         "stopNameEn": "Tsing Sin Playground, Castle Peak Road",
         "scheduledEtaTs": 1796753479000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753515082,
+        "cumulativeMins": 62,
+        "status": "已到站"
       },
       "47": {
         "seq": 47,
         "stopName": "置樂花園, 青山公路",
         "stopNameEn": "Chi Lok Fa Yuen, Castle Peak Road",
         "scheduledEtaTs": 1796753524000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753560783,
+        "cumulativeMins": 63,
+        "status": "已到站"
       }
     }
   },
@@ -47057,144 +45737,144 @@
         "stopName": "豐景園",
         "stopNameEn": "GOODVIEW GARDEN",
         "scheduledEtaTs": 1796752169000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 42,
+        "status": "已到站"
       },
       "13": {
         "seq": 13,
         "stopName": "翠寧花園",
         "stopNameEn": "TSUI NING GARDEN",
         "scheduledEtaTs": 1796752208000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 42,
+        "status": "已到站"
       },
       "14": {
         "seq": 14,
         "stopName": "友愛邨",
         "stopNameEn": "YAU OI ESTATE",
         "scheduledEtaTs": 1796752323000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752361092,
+        "cumulativeMins": 43,
+        "status": "已到站"
       },
       "15": {
         "seq": 15,
         "stopName": "屯門市廣場",
         "stopNameEn": "TUEN MUN TOWN PLAZA",
         "scheduledEtaTs": 1796752448000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752527687,
+        "cumulativeMins": 45,
+        "status": "已到站"
       },
       "16": {
         "seq": 16,
         "stopName": "新墟街市",
         "stopNameEn": "SAN HUI MARKET",
         "scheduledEtaTs": 1796752511000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752630486,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "17": {
         "seq": 17,
         "stopName": "紅橋",
         "stopNameEn": "HUNG KIU",
         "scheduledEtaTs": 1796752559000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752630486,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "18": {
         "seq": 18,
         "stopName": "天水圍站",
         "stopNameEn": "TIN SHUI WAI STATION",
         "scheduledEtaTs": 1796752989000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753071582,
+        "cumulativeMins": 55,
+        "status": "已到站"
       },
       "19": {
         "seq": 19,
         "stopName": "天盛苑",
         "stopNameEn": "TIN SHING COURT",
         "scheduledEtaTs": 1796753055000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753142784,
+        "cumulativeMins": 56,
+        "status": "已到站"
       },
       "20": {
         "seq": 20,
         "stopName": "賞湖居",
         "stopNameEn": "SHERWOOD COURT",
         "scheduledEtaTs": 1796753201000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753213785,
+        "cumulativeMins": 57,
+        "status": "已到站"
       },
       "21": {
         "seq": 21,
         "stopName": "天水圍公園",
         "stopNameEn": "TIN SHUI WAI PARK",
         "scheduledEtaTs": 1796753300000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753259877,
+        "cumulativeMins": 58,
+        "status": "已到站"
       },
       "22": {
         "seq": 22,
         "stopName": "天瑞邨",
         "stopNameEn": "TIN SHUI ESTATE",
         "scheduledEtaTs": 1796753353000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 60,
+        "status": "已到站"
       },
       "23": {
         "seq": 23,
         "stopName": "天華邨",
         "stopNameEn": "TIN WAH ESTATE",
         "scheduledEtaTs": 1796753499000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753515082,
+        "cumulativeMins": 62,
+        "status": "已到站"
       },
       "24": {
         "seq": 24,
         "stopName": "天恩邨",
         "stopNameEn": "TIN YAN ESTATE",
         "scheduledEtaTs": 1796753567000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753560783,
+        "cumulativeMins": 63,
+        "status": "已到站"
       },
       "25": {
         "seq": 25,
         "stopName": "天逸邨逸洋樓",
         "stopNameEn": "YAT YEUNG HOUSE TIN YAT ESTATE",
         "scheduledEtaTs": 1796753726000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753706285,
+        "cumulativeMins": 65,
+        "status": "已到站"
       },
       "26": {
         "seq": 26,
         "stopName": "香港青年協會李兆基書院",
         "stopNameEn": "HKFYG LEE SHAU KEE COLLEGE",
         "scheduledEtaTs": 1796753862000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753857881,
+        "cumulativeMins": 68,
+        "status": "已到站"
       },
       "27": {
         "seq": 27,
         "stopName": "美湖居",
         "stopNameEn": "MAYWOOD COURT",
         "scheduledEtaTs": 1796753927000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753969689,
+        "cumulativeMins": 69,
+        "status": "已到站"
       },
       "28": {
         "seq": 28,
@@ -47504,108 +46184,108 @@
         "stopName": "屯門公路巴士轉乘站(上層), 屯門公路",
         "stopNameEn": "Tuen Mun Road Bus-Bus Interchange (Upper Level), Tuen Mun Road",
         "scheduledEtaTs": 1796752624000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752921485,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "27": {
         "seq": 27,
         "stopName": "屯門市廣場, 屯喜路",
         "stopNameEn": "Tuen Mun Town Plaza, Tuen Hi Road",
         "scheduledEtaTs": 1796753031000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753332476,
+        "cumulativeMins": 54,
+        "status": "已到站"
       },
       "28": {
         "seq": 28,
         "stopName": "新墟街市, 屯門公路",
         "stopNameEn": "San Hui Market, Tuen Mun Road",
         "scheduledEtaTs": 1796753107000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753408580,
+        "cumulativeMins": 55,
+        "status": "已到站"
       },
       "29": {
         "seq": 29,
         "stopName": "紅橋, 屯門公路",
         "stopNameEn": "Hung Kiu, Tuen Mun Road",
         "scheduledEtaTs": 1796753156000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753480987,
+        "cumulativeMins": 56,
+        "status": "已到站"
       },
       "30": {
         "seq": 30,
         "stopName": "虎地, 屯門公路",
         "stopNameEn": "Fu Tei, Tuen Mun Road",
         "scheduledEtaTs": 1796753254000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753560783,
+        "cumulativeMins": 58,
+        "status": "已到站"
       },
       "31": {
         "seq": 31,
         "stopName": "五柳路, 藍地交匯處",
         "stopNameEn": "Ng Lau Road, Lam Tei Interchange",
         "scheduledEtaTs": 1796753295000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753560783,
+        "cumulativeMins": 58,
+        "status": "已到站"
       },
       "32": {
         "seq": 32,
         "stopName": "欣田邨, 青麟路",
         "stopNameEn": "Yan Tin Estate, Tsing Lun Road",
         "scheduledEtaTs": 1796753351000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753631085,
+        "cumulativeMins": 59,
+        "status": "已到站"
       },
       "33": {
         "seq": 33,
         "stopName": "菁田邨",
         "stopNameEn": "Ching Tin Estate",
         "scheduledEtaTs": 1796753475000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753777975,
+        "cumulativeMins": 61,
+        "status": "已到站"
       },
       "34": {
         "seq": 34,
         "stopName": "NOVO LAND, 欣寶路",
         "stopNameEn": "NOVO LAND, Yan Po Road",
         "scheduledEtaTs": 1796753536000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753777975,
+        "cumulativeMins": 61,
+        "status": "已到站"
       },
       "35": {
         "seq": 35,
         "stopName": "和田邨",
         "stopNameEn": "Wo Tin Estate",
         "scheduledEtaTs": 1796753654000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753930087,
+        "cumulativeMins": 64,
+        "status": "已到站"
       },
       "36": {
         "seq": 36,
         "stopName": "NOVO LAND, 欣寶路",
         "stopNameEn": "NOVO LAND, Yan Po Road",
         "scheduledEtaTs": 1796753691000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796754002881,
+        "cumulativeMins": 65,
+        "status": "已到站"
       },
       "37": {
         "seq": 37,
         "stopName": "菁田邨",
         "stopNameEn": "Ching Tin Estate",
         "scheduledEtaTs": 1796753705000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796754074881,
+        "cumulativeMins": 66,
+        "status": "已到站"
       }
     }
   },
@@ -47744,162 +46424,162 @@
         "stopName": "屯門公路巴士轉乘站(上層), 屯門公路",
         "stopNameEn": "Tuen Mun Road Bus-Bus Interchange (Upper Level), Tuen Mun Road",
         "scheduledEtaTs": 1796752484000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752483983,
+        "cumulativeMins": 40,
+        "status": "已到站"
       },
       "15": {
         "seq": 15,
         "stopName": "大欖涌, 青山公路",
         "stopNameEn": "Tai Lam Chung, Castle Peak Road",
         "scheduledEtaTs": 1796752660000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753142784,
+        "cumulativeMins": 51,
+        "status": "已到站"
       },
       "16": {
         "seq": 16,
         "stopName": "小欖, 青山公路",
         "stopNameEn": "Siu Lam, Castle Peak Road",
         "scheduledEtaTs": 1796752711000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753142784,
+        "cumulativeMins": 51,
+        "status": "已到站"
       },
       "17": {
         "seq": 17,
         "stopName": "澄麗路, 青山公路",
         "stopNameEn": "Ching Lai Road, Castle Peak Road",
         "scheduledEtaTs": 1796752754000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753213785,
+        "cumulativeMins": 52,
+        "status": "已到站"
       },
       "18": {
         "seq": 18,
         "stopName": "小欖村, 青山公路",
         "stopNameEn": "Siu Lam Tsuen, Castle Peak Road",
         "scheduledEtaTs": 1796752775000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753213785,
+        "cumulativeMins": 52,
+        "status": "已到站"
       },
       "19": {
         "seq": 19,
         "stopName": "小欖新村, 青山公路",
         "stopNameEn": "Siu Lam San Tsuen, Castle Peak Road",
         "scheduledEtaTs": 1796752803000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753213785,
+        "cumulativeMins": 52,
+        "status": "已到站"
       },
       "20": {
         "seq": 20,
         "stopName": "愛琴灣, 青山公路",
         "stopNameEn": "The Aegean, Castle Peak Road",
         "scheduledEtaTs": 1796752834000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 55,
+        "status": "已到站"
       },
       "21": {
         "seq": 21,
         "stopName": "小秀村, 青山公路",
         "stopNameEn": "Siu Sau Tsuen, Castle Peak Road",
         "scheduledEtaTs": 1796752860000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 55,
+        "status": "已到站"
       },
       "22": {
         "seq": 22,
         "stopName": "龍珠島, 青山公路",
         "stopNameEn": "Pearl Island, Castle Peak Road",
         "scheduledEtaTs": 1796752903000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 55,
+        "status": "已到站"
       },
       "23": {
         "seq": 23,
         "stopName": "香港黃金海岸, 青山公路",
         "stopNameEn": "Hong Kong Gold Coast, Castle Peak Road",
         "scheduledEtaTs": 1796752973000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753442278,
+        "cumulativeMins": 56,
+        "status": "已到站"
       },
       "24": {
         "seq": 24,
         "stopName": "黃金泳灘, 青山公路",
         "stopNameEn": "Golden Beach, Castle Peak Road",
         "scheduledEtaTs": 1796753020000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753515082,
+        "cumulativeMins": 57,
+        "status": "已到站"
       },
       "25": {
         "seq": 25,
         "stopName": "咖啡灣, 青山公路",
         "stopNameEn": "Cafeteria Beach, Castle Peak Road",
         "scheduledEtaTs": 1796753085000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753516000,
+        "cumulativeMins": 57,
+        "status": "已到站"
       },
       "26": {
         "seq": 26,
         "stopName": "碧翠花園, 青山公路",
         "stopNameEn": "Bayview Terrace, Castle Peak Road",
         "scheduledEtaTs": 1796753116000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753597587,
+        "cumulativeMins": 58,
+        "status": "已到站"
       },
       "27": {
         "seq": 27,
         "stopName": "青山灣泳灘, 青山公路",
         "stopNameEn": "Castle Peak Beach, Castle Peak Road",
         "scheduledEtaTs": 1796753142000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753597587,
+        "cumulativeMins": 58,
+        "status": "已到站"
       },
       "28": {
         "seq": 28,
         "stopName": "三聖邨, 青山公路",
         "stopNameEn": "Sam Shing Estate, Castle Peak Road",
         "scheduledEtaTs": 1796753167000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753597587,
+        "cumulativeMins": 58,
+        "status": "已到站"
       },
       "29": {
         "seq": 29,
         "stopName": "恒福花園, 海榮路",
         "stopNameEn": "Hanford Garden, Hoi Wing Road",
         "scheduledEtaTs": 1796753233000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753672186,
+        "cumulativeMins": 60,
+        "status": "已到站"
       },
       "30": {
         "seq": 30,
         "stopName": "屯門中央廣場, 海榮路",
         "stopNameEn": "Tuen Mun Central Square, Hoi Wing Road",
         "scheduledEtaTs": 1796753330000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753814976,
+        "cumulativeMins": 62,
+        "status": "已到站"
       },
       "31": {
         "seq": 31,
         "stopName": "湖景邨湖翠樓, 湖景路",
         "stopNameEn": "Wu Tsui House Wu King Estate, Wu King Road",
         "scheduledEtaTs": 1796753463000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753969689,
+        "cumulativeMins": 64,
+        "status": "已到站"
       },
       "32": {
         "seq": 32,
@@ -48047,90 +46727,90 @@
         "stopName": "屯門公路轉車站",
         "stopNameEn": "TUEN MUN ROAD BBI",
         "scheduledEtaTs": 1796752852000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752995083,
+        "cumulativeMins": 38,
+        "status": "已到站"
       },
       "12": {
         "seq": 12,
         "stopName": "屯門市廣場",
         "stopNameEn": "TUEN MUN TOWN PLAZA",
         "scheduledEtaTs": 1796753202000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 45,
+        "status": "已到站"
       },
       "13": {
         "seq": 13,
         "stopName": "新墟街市",
         "stopNameEn": "SAN HUI MARKET",
         "scheduledEtaTs": 1796753270000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753408580,
+        "cumulativeMins": 45,
+        "status": "已到站"
       },
       "14": {
         "seq": 14,
         "stopName": "紅橋",
         "stopNameEn": "HUNG KIU",
         "scheduledEtaTs": 1796753321000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753442278,
+        "cumulativeMins": 46,
+        "status": "已到站"
       },
       "15": {
         "seq": 15,
         "stopName": "大興體育館",
         "stopNameEn": "TAI HING SPORTS CENTRE",
         "scheduledEtaTs": 1796753418000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753515082,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "16": {
         "seq": 16,
         "stopName": "翠林花園",
         "stopNameEn": "GREENLAND GARDEN",
         "scheduledEtaTs": 1796753550000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753631085,
+        "cumulativeMins": 49,
+        "status": "已到站"
       },
       "17": {
         "seq": 17,
         "stopName": "大興街",
         "stopNameEn": "TAI HING STREET",
         "scheduledEtaTs": 1796753688000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753777975,
+        "cumulativeMins": 51,
+        "status": "已到站"
       },
       "18": {
         "seq": 18,
         "stopName": "石排站",
         "stopNameEn": "SHEK PAI STATION",
         "scheduledEtaTs": 1796753750000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753857881,
+        "cumulativeMins": 53,
+        "status": "已到站"
       },
       "19": {
         "seq": 19,
         "stopName": "新圍苑",
         "stopNameEn": "SAN WAI COURT",
         "scheduledEtaTs": 1796753843000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753895884,
+        "cumulativeMins": 53,
+        "status": "已到站"
       },
       "20": {
         "seq": 20,
         "stopName": "兆邦苑",
         "stopNameEn": "SIU PONG COURT",
         "scheduledEtaTs": 1796753927000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796754002881,
+        "cumulativeMins": 55,
+        "status": "已到站"
       },
       "21": {
         "seq": 21,
@@ -48386,72 +47066,72 @@
         "stopName": "西區海底隧道巴士轉乘站",
         "stopNameEn": "Western Harbour Crossing Bus-Bus Interchange",
         "scheduledEtaTs": 1796753517000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753294483,
+        "cumulativeMins": 38,
+        "status": "已到站"
       },
       "26": {
         "seq": 26,
         "stopName": "港澳碼頭, 干諾道中",
         "stopNameEn": "Macao Ferry, Connaught Road Central",
         "scheduledEtaTs": 1796753863000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753672186,
+        "cumulativeMins": 45,
+        "status": "已到站"
       },
       "27": {
         "seq": 27,
         "stopName": "海港政府大樓, 統一碼頭道",
         "stopNameEn": "Harbour Building, Pier Road",
         "scheduledEtaTs": 1796753926000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753744279,
+        "cumulativeMins": 46,
+        "status": "已到站"
       },
       "28": {
         "seq": 28,
         "stopName": "怡和大廈, 干諾道中",
         "stopNameEn": "Jardine House, Connaught Road Central",
         "scheduledEtaTs": 1796753997000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753814976,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "29": {
         "seq": 29,
         "stopName": "金鐘 - 力寶中心, 紅棉路",
         "stopNameEn": "Admiralty - Lippo Centre, Cotton Tree Drive",
         "scheduledEtaTs": 1796754061000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753895884,
+        "cumulativeMins": 48,
+        "status": "已到站"
       },
       "30": {
         "seq": 30,
         "stopName": "金鐘 - 統一中心, 金鐘道",
         "stopNameEn": "Admiralty - United Centre, Queensway",
         "scheduledEtaTs": 1796754096000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753895884,
+        "cumulativeMins": 48,
+        "status": "已到站"
       },
       "31": {
         "seq": 31,
         "stopName": "軍器廠街, 軒尼詩道",
         "stopNameEn": "Arsenal Street, Hennessy Road",
         "scheduledEtaTs": 1796754135000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753895884,
+        "cumulativeMins": 48,
+        "status": "已到站"
       },
       "32": {
         "seq": 32,
         "stopName": "菲林明道, 軒尼詩道",
         "stopNameEn": "Fleming Road, Hennessy Road",
         "scheduledEtaTs": 1796754210000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753969689,
+        "cumulativeMins": 49,
+        "status": "已到站"
       },
       "33": {
         "seq": 33,
@@ -48617,117 +47297,117 @@
         "stopName": "麒麟圍",
         "stopNameEn": "KEI LUN WAI",
         "scheduledEtaTs": 1796752213000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 20,
+        "status": "已到站"
       },
       "14": {
         "seq": 14,
         "stopName": "欣田邨",
         "stopNameEn": "YAN TIN ESTATE",
         "scheduledEtaTs": 1796752298000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 20,
+        "status": "已到站"
       },
       "15": {
         "seq": 15,
         "stopName": "五柳路",
         "stopNameEn": "NG LAU ROAD",
         "scheduledEtaTs": 1796752369000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 22,
+        "status": "已到站"
       },
       "16": {
         "seq": 16,
         "stopName": "虎地",
         "stopNameEn": "FU TEI",
         "scheduledEtaTs": 1796752428000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752483983,
+        "cumulativeMins": 23,
+        "status": "已到站"
       },
       "17": {
         "seq": 17,
         "stopName": "紅橋",
         "stopNameEn": "HUNG KIU",
         "scheduledEtaTs": 1796752511000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752558689,
+        "cumulativeMins": 24,
+        "status": "已到站"
       },
       "18": {
         "seq": 18,
         "stopName": "新墟街市",
         "stopNameEn": "SAN HUI MARKET",
         "scheduledEtaTs": 1796752574000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752599883,
+        "cumulativeMins": 25,
+        "status": "已到站"
       },
       "19": {
         "seq": 19,
         "stopName": "屯門市中心總站",
         "stopNameEn": "TUEN MUN CENTRAL BUS TERMINUS",
         "scheduledEtaTs": 1796752694000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752706079,
+        "cumulativeMins": 27,
+        "status": "已到站"
       },
       "20": {
         "seq": 20,
         "stopName": "安定邨",
         "stopNameEn": "ON TING ESTATE",
         "scheduledEtaTs": 1796752804000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752747782,
+        "cumulativeMins": 28,
+        "status": "已到站"
       },
       "21": {
         "seq": 21,
         "stopName": "兆麟苑",
         "stopNameEn": "SIU LUN COURT",
         "scheduledEtaTs": 1796752891000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752889980,
+        "cumulativeMins": 30,
+        "status": "已到站"
       },
       "22": {
         "seq": 22,
         "stopName": "豐景園",
         "stopNameEn": "GOODVIEW GARDEN",
         "scheduledEtaTs": 1796752965000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752921485,
+        "cumulativeMins": 30,
+        "status": "已到站"
       },
       "23": {
         "seq": 23,
         "stopName": "屯門公路轉車站",
         "stopNameEn": "TUEN MUN ROAD BBI",
         "scheduledEtaTs": 1796753423000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 38,
+        "status": "已到站"
       },
       "24": {
         "seq": 24,
         "stopName": "荃景圍天橋",
         "stopNameEn": "TSUEN KING CIRCUIT FLYOVER",
         "scheduledEtaTs": 1796754051000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753969689,
+        "cumulativeMins": 48,
+        "status": "已到站"
       },
       "25": {
         "seq": 25,
         "stopName": "愉景新城",
         "stopNameEn": "DISCOVERY PARK",
         "scheduledEtaTs": 1796754141000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796754074881,
+        "cumulativeMins": 50,
+        "status": "已到站"
       },
       "26": {
         "seq": 26,
@@ -48947,108 +47627,108 @@
         "stopName": "屯門公路轉車站",
         "stopNameEn": "TUEN MUN ROAD BBI",
         "scheduledEtaTs": 1796752579000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752706079,
+        "cumulativeMins": 27,
+        "status": "已到站"
       },
       "13": {
         "seq": 13,
         "stopName": "豐景園",
         "stopNameEn": "GOODVIEW GARDEN",
         "scheduledEtaTs": 1796752996000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753112074,
+        "cumulativeMins": 34,
+        "status": "已到站"
       },
       "14": {
         "seq": 14,
         "stopName": "翠寧花園",
         "stopNameEn": "TSUI NING GARDEN",
         "scheduledEtaTs": 1796753030000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753183475,
+        "cumulativeMins": 35,
+        "status": "已到站"
       },
       "15": {
         "seq": 15,
         "stopName": "友愛邨",
         "stopNameEn": "YAU OI ESTATE",
         "scheduledEtaTs": 1796753165000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753294483,
+        "cumulativeMins": 37,
+        "status": "已到站"
       },
       "16": {
         "seq": 16,
         "stopName": "屯門市廣場",
         "stopNameEn": "TUEN MUN TOWN PLAZA",
         "scheduledEtaTs": 1796753297000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753408580,
+        "cumulativeMins": 39,
+        "status": "已到站"
       },
       "17": {
         "seq": 17,
         "stopName": "新墟街市",
         "stopNameEn": "SAN HUI MARKET",
         "scheduledEtaTs": 1796753366000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753515082,
+        "cumulativeMins": 40,
+        "status": "已到站"
       },
       "18": {
         "seq": 18,
         "stopName": "紅橋",
         "stopNameEn": "HUNG KIU",
         "scheduledEtaTs": 1796753419000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753560783,
+        "cumulativeMins": 41,
+        "status": "已到站"
       },
       "19": {
         "seq": 19,
         "stopName": "虎地",
         "stopNameEn": "FU TEI",
         "scheduledEtaTs": 1796753523000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753631085,
+        "cumulativeMins": 42,
+        "status": "已到站"
       },
       "20": {
         "seq": 20,
         "stopName": "五柳路",
         "stopNameEn": "NG LAU ROAD",
         "scheduledEtaTs": 1796753584000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753672186,
+        "cumulativeMins": 43,
+        "status": "已到站"
       },
       "21": {
         "seq": 21,
         "stopName": "兆康路",
         "stopNameEn": "SIU HONG ROAD",
         "scheduledEtaTs": 1796753645000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753777975,
+        "cumulativeMins": 45,
+        "status": "已到站"
       },
       "22": {
         "seq": 22,
         "stopName": "兆康苑兆賢閣",
         "stopNameEn": "SIU YIN HOUSE SIU HONG COURT",
         "scheduledEtaTs": 1796753752000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753895884,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "23": {
         "seq": 23,
         "stopName": "屯門醫院",
         "stopNameEn": "TUEN MUN HOSPITAL",
         "scheduledEtaTs": 1796753785000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753969689,
+        "cumulativeMins": 48,
+        "status": "已到站"
       },
       "24": {
         "seq": 24,
@@ -49232,189 +47912,189 @@
         "stopName": "屯門赤鱲角隧道轉車站",
         "stopNameEn": "TUEN MUN CHEK LAP KOK TUNNEL BBI",
         "scheduledEtaTs": 1796752253000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752483983,
+        "cumulativeMins": 23,
+        "status": "已到站"
       },
       "5": {
         "seq": 5,
         "stopName": "蝴蝶灣",
         "stopNameEn": "BUTTERFLY BEACH",
         "scheduledEtaTs": 1796752379000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752630486,
+        "cumulativeMins": 25,
+        "status": "已到站"
       },
       "6": {
         "seq": 6,
         "stopName": "蝴蝶站",
         "stopNameEn": "BUTTERFLY STATION",
         "scheduledEtaTs": 1796752442000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752671384,
+        "cumulativeMins": 26,
+        "status": "已到站"
       },
       "7": {
         "seq": 7,
         "stopName": "蝴蝶灣體育館",
         "stopNameEn": "BUTTERFLY BEACH SPORTS CENTRE",
         "scheduledEtaTs": 1796752501000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752706079,
+        "cumulativeMins": 26,
+        "status": "已到站"
       },
       "8": {
         "seq": 8,
         "stopName": "湖山網球場(悅湖山莊)",
         "stopNameEn": "WU SHAN TENNIS COURT (YUET WU VILLA)",
         "scheduledEtaTs": 1796752582000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752817075,
+        "cumulativeMins": 28,
+        "status": "已到站"
       },
       "9": {
         "seq": 9,
         "stopName": "邁亞美海灣",
         "stopNameEn": "MIAMI BEACH TOWERS",
         "scheduledEtaTs": 1796752671000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752964382,
+        "cumulativeMins": 31,
+        "status": "已到站"
       },
       "10": {
         "seq": 10,
         "stopName": "屯門碼頭",
         "stopNameEn": "TUEN MUN PIER HEAD",
         "scheduledEtaTs": 1796752736000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752964382,
+        "cumulativeMins": 31,
+        "status": "已到站"
       },
       "11": {
         "seq": 11,
         "stopName": "湖景邨湖畔樓",
         "stopNameEn": "WU BOON HOUSE WU KING ESTATE",
         "scheduledEtaTs": 1796752840000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753071582,
+        "cumulativeMins": 32,
+        "status": "已到站"
       },
       "12": {
         "seq": 12,
         "stopName": "湖景邨湖翠樓",
         "stopNameEn": "WU TSUI HOUSE WU KING ESTATE",
         "scheduledEtaTs": 1796752870000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753071582,
+        "cumulativeMins": 32,
+        "status": "已到站"
       },
       "13": {
         "seq": 13,
         "stopName": "御海灣",
         "stopNameEn": "REGENCY BAY",
         "scheduledEtaTs": 1796752982000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753213785,
+        "cumulativeMins": 35,
+        "status": "已到站"
       },
       "14": {
         "seq": 14,
         "stopName": "屯門官立中學",
         "stopNameEn": "TUEN MUN GOVERNMENT SECONDARY SCHOOL",
         "scheduledEtaTs": 1796753197000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 37,
+        "status": "已到站"
       },
       "15": {
         "seq": 15,
         "stopName": "恒順園",
         "stopNameEn": "HANDSOME COURT",
         "scheduledEtaTs": 1796753357000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753515082,
+        "cumulativeMins": 40,
+        "status": "已到站"
       },
       "16": {
         "seq": 16,
         "stopName": "恒豐園",
         "stopNameEn": "HARVEST GARDEN",
         "scheduledEtaTs": 1796753417000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753672186,
+        "cumulativeMins": 42,
+        "status": "已到站"
       },
       "17": {
         "seq": 17,
         "stopName": "三聖邨",
         "stopNameEn": "SAM SHING ESTATE",
         "scheduledEtaTs": 1796753487000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753744279,
+        "cumulativeMins": 44,
+        "status": "已到站"
       },
       "18": {
         "seq": 18,
         "stopName": "青山灣",
         "stopNameEn": "CASTLE PEAK BEACH",
         "scheduledEtaTs": 1796753514000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753777975,
+        "cumulativeMins": 44,
+        "status": "已到站"
       },
       "19": {
         "seq": 19,
         "stopName": "海景花園",
         "stopNameEn": "SEA VIEW GARDEN",
         "scheduledEtaTs": 1796753541000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753777975,
+        "cumulativeMins": 44,
+        "status": "已到站"
       },
       "20": {
         "seq": 20,
         "stopName": "咖啡灣",
         "stopNameEn": "CAFETERIA BEACH",
         "scheduledEtaTs": 1796753571000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753814976,
+        "cumulativeMins": 45,
+        "status": "已到站"
       },
       "21": {
         "seq": 21,
         "stopName": "黃金泳灘",
         "stopNameEn": "GOLDEN BEACH",
         "scheduledEtaTs": 1796753610000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753857881,
+        "cumulativeMins": 46,
+        "status": "已到站"
       },
       "22": {
         "seq": 22,
         "stopName": "香港黃金海岸",
         "stopNameEn": "HONG KONG GOLD COAST",
         "scheduledEtaTs": 1796753670000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753930087,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "23": {
         "seq": 23,
         "stopName": "愛琴海岸",
         "stopNameEn": "AEGEAN COAST",
         "scheduledEtaTs": 1796753738000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753969689,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "24": {
         "seq": 24,
         "stopName": "星堤",
         "stopNameEn": "AVIGNON",
         "scheduledEtaTs": 1796753826000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796754041089,
+        "cumulativeMins": 49,
+        "status": "已到站"
       },
       "25": {
         "seq": 25,
@@ -49553,135 +48233,135 @@
         "stopName": "屯門赤鱲角隧道轉車站",
         "stopNameEn": "TUEN MUN CHEK LAP KOK TUNNEL BBI",
         "scheduledEtaTs": 1796752447000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 22,
+        "status": "已到站"
       },
       "5": {
         "seq": 5,
         "stopName": "蝴蝶灣",
         "stopNameEn": "BUTTERFLY BEACH",
         "scheduledEtaTs": 1796752579000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752558689,
+        "cumulativeMins": 24,
+        "status": "已到站"
       },
       "6": {
         "seq": 6,
         "stopName": "蝴蝶站",
         "stopNameEn": "BUTTERFLY STATION",
         "scheduledEtaTs": 1796752646000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752630486,
+        "cumulativeMins": 25,
+        "status": "已到站"
       },
       "7": {
         "seq": 7,
         "stopName": "新屯門中心",
         "stopNameEn": "SUN TUEN MUN CENTRE",
         "scheduledEtaTs": 1796752721000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752747782,
+        "cumulativeMins": 27,
+        "status": "已到站"
       },
       "8": {
         "seq": 8,
         "stopName": "龍門站",
         "stopNameEn": "LUNG MUN STATION",
         "scheduledEtaTs": 1796752801000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752817075,
+        "cumulativeMins": 28,
+        "status": "已到站"
       },
       "9": {
         "seq": 9,
         "stopName": "豐景園",
         "stopNameEn": "GOODVIEW GARDEN",
         "scheduledEtaTs": 1796752965000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752964382,
+        "cumulativeMins": 31,
+        "status": "已到站"
       },
       "10": {
         "seq": 10,
         "stopName": "翠寧花園",
         "stopNameEn": "TSUI NING GARDEN",
         "scheduledEtaTs": 1796753003000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752995083,
+        "cumulativeMins": 31,
+        "status": "已到站"
       },
       "11": {
         "seq": 11,
         "stopName": "友愛邨",
         "stopNameEn": "YAU OI ESTATE",
         "scheduledEtaTs": 1796753127000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753071582,
+        "cumulativeMins": 33,
+        "status": "已到站"
       },
       "12": {
         "seq": 12,
         "stopName": "屯門公園",
         "stopNameEn": "TUEN MUN PARK",
         "scheduledEtaTs": 1796753187000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753142784,
+        "cumulativeMins": 34,
+        "status": "已到站"
       },
       "13": {
         "seq": 13,
         "stopName": "屯門站總站",
         "stopNameEn": "TUEN MUN STATION BUS TERMINUS",
         "scheduledEtaTs": 1796753350000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753259877,
+        "cumulativeMins": 36,
+        "status": "已到站"
       },
       "14": {
         "seq": 14,
         "stopName": "屯門消防局",
         "stopNameEn": "TUEN MUN FIRE STATION",
         "scheduledEtaTs": 1796753612000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753515082,
+        "cumulativeMins": 40,
+        "status": "已到站"
       },
       "15": {
         "seq": 15,
         "stopName": "鳴琴站",
         "stopNameEn": "MING KUM STATION",
         "scheduledEtaTs": 1796753681000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753597587,
+        "cumulativeMins": 41,
+        "status": "已到站"
       },
       "16": {
         "seq": 16,
         "stopName": "中電",
         "stopNameEn": "CHINA LIGHT BUILDING",
         "scheduledEtaTs": 1796753807000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753744279,
+        "cumulativeMins": 44,
+        "status": "已到站"
       },
       "17": {
         "seq": 17,
         "stopName": "台山小學",
         "stopNameEn": "TOI SHAN PRIMARY SCHOOL",
         "scheduledEtaTs": 1796753905000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753895884,
+        "cumulativeMins": 46,
+        "status": "已到站"
       },
       "18": {
         "seq": 18,
         "stopName": "大興體育館",
         "stopNameEn": "TAI HING SPORTS CENTRE",
         "scheduledEtaTs": 1796753992000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753969689,
+        "cumulativeMins": 47,
+        "status": "已到站"
       },
       "19": {
         "seq": 19,
@@ -49901,342 +48581,342 @@
         "stopName": "大涌道福來邨",
         "stopNameEn": "FUK LOI ESTATE TAI CHUNG ROAD",
         "scheduledEtaTs": 1796752207000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752330491,
+        "cumulativeMins": 17,
+        "status": "已到站"
       },
       "12": {
         "seq": 12,
         "stopName": "祈德尊新邨",
         "stopNameEn": "CLAGUE GARDEN ESTATE",
         "scheduledEtaTs": 1796752267000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 19,
+        "status": "已到站"
       },
       "13": {
         "seq": 13,
         "stopName": "麗城花園第三期",
         "stopNameEn": "BELVEDERE GARDEN PHASE 3",
         "scheduledEtaTs": 1796752403000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752558689,
+        "cumulativeMins": 21,
+        "status": "已到站"
       },
       "14": {
         "seq": 14,
         "stopName": "灣景花園",
         "stopNameEn": "BAYVIEW GARDEN",
         "scheduledEtaTs": 1796752464000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752599883,
+        "cumulativeMins": 22,
+        "status": "已到站"
       },
       "15": {
         "seq": 15,
         "stopName": "翠景臺",
         "stopNameEn": "GREENVIEW TERRACE",
         "scheduledEtaTs": 1796752486000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752671384,
+        "cumulativeMins": 23,
+        "status": "已到站"
       },
       "16": {
         "seq": 16,
         "stopName": "油柑頭",
         "stopNameEn": "YAU KOM TAU",
         "scheduledEtaTs": 1796752526000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752671384,
+        "cumulativeMins": 23,
+        "status": "已到站"
       },
       "17": {
         "seq": 17,
         "stopName": "近水灣",
         "stopNameEn": "APPROACH BEACH",
         "scheduledEtaTs": 1796752608000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752747782,
+        "cumulativeMins": 24,
+        "status": "已到站"
       },
       "18": {
         "seq": 18,
         "stopName": "南山游泳會",
         "stopNameEn": "SOUTH MOUNTAIN SWIMMING ASSOCIATION",
         "scheduledEtaTs": 1796752645000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752777981,
+        "cumulativeMins": 25,
+        "status": "已到站"
       },
       "19": {
         "seq": 19,
         "stopName": "汀九",
         "stopNameEn": "TING KAU",
         "scheduledEtaTs": 1796752681000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752777981,
+        "cumulativeMins": 25,
+        "status": "已到站"
       },
       "20": {
         "seq": 20,
         "stopName": "麗都灣",
         "stopNameEn": "LIDO BEACH",
         "scheduledEtaTs": 1796752718000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752817075,
+        "cumulativeMins": 25,
+        "status": "已到站"
       },
       "21": {
         "seq": 21,
         "stopName": "海美灣",
         "stopNameEn": "HOI MEI BEACH",
         "scheduledEtaTs": 1796752762000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752889980,
+        "cumulativeMins": 26,
+        "status": "已到站"
       },
       "22": {
         "seq": 22,
         "stopName": "深井深慈街",
         "stopNameEn": "SHAM TSZ STREET SHAM TSENG",
         "scheduledEtaTs": 1796752818000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752921485,
+        "cumulativeMins": 27,
+        "status": "已到站"
       },
       "23": {
         "seq": 23,
         "stopName": "碧堤半島",
         "stopNameEn": "BELLAGIO",
         "scheduledEtaTs": 1796752868000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752995083,
+        "cumulativeMins": 28,
+        "status": "已到站"
       },
       "24": {
         "seq": 24,
         "stopName": "深井村",
         "stopNameEn": "SHAM TSENG VILLAGE",
         "scheduledEtaTs": 1796752949000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753037178,
+        "cumulativeMins": 29,
+        "status": "已到站"
       },
       "25": {
         "seq": 25,
         "stopName": "馬灣碼頭",
         "stopNameEn": "MA WAN PIER",
         "scheduledEtaTs": 1796752999000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753071582,
+        "cumulativeMins": 30,
+        "status": "已到站"
       },
       "26": {
         "seq": 26,
         "stopName": "浪翠園第三期",
         "stopNameEn": "SEA CREST VILLA PHASE 3",
         "scheduledEtaTs": 1796753039000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753142784,
+        "cumulativeMins": 31,
+        "status": "已到站"
       },
       "27": {
         "seq": 27,
         "stopName": "浪翠園第四期",
         "stopNameEn": "SEA CREST VILLA PHASE 4",
         "scheduledEtaTs": 1796753063000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753142784,
+        "cumulativeMins": 31,
+        "status": "已到站"
       },
       "28": {
         "seq": 28,
         "stopName": "青龍頭村",
         "stopNameEn": "TSING LUNG TAU TSUEN",
         "scheduledEtaTs": 1796753093000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753183475,
+        "cumulativeMins": 31,
+        "status": "已到站"
       },
       "29": {
         "seq": 29,
         "stopName": "豪景花園",
         "stopNameEn": "HONG KONG GARDEN",
         "scheduledEtaTs": 1796753131000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753259877,
+        "cumulativeMins": 33,
+        "status": "已到站"
       },
       "30": {
         "seq": 30,
         "stopName": "豪景花園商場",
         "stopNameEn": "HONG KONG GARDEN COMMERCIAL COMPLEX",
         "scheduledEtaTs": 1796753145000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753259877,
+        "cumulativeMins": 33,
+        "status": "已到站"
       },
       "31": {
         "seq": 31,
         "stopName": "御天峰",
         "stopNameEn": "VISTACLIFF",
         "scheduledEtaTs": 1796753178000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753259877,
+        "cumulativeMins": 33,
+        "status": "已到站"
       },
       "32": {
         "seq": 32,
         "stopName": "御海峰",
         "stopNameEn": "VISTACOVE",
         "scheduledEtaTs": 1796753228000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753332476,
+        "cumulativeMins": 34,
+        "status": "已到站"
       },
       "33": {
         "seq": 33,
         "stopName": "嘉龍村",
         "stopNameEn": "KA LOON TSUEN",
         "scheduledEtaTs": 1796753260000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 35,
+        "status": "已到站"
       },
       "34": {
         "seq": 34,
         "stopName": "屯門公路轉車站",
         "stopNameEn": "TUEN MUN ROAD BBI",
         "scheduledEtaTs": 1796753383000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753480987,
+        "cumulativeMins": 36,
+        "status": "已到站"
       },
       "35": {
         "seq": 35,
         "stopName": "大欖涌",
         "stopNameEn": "TAI LAM CHUNG",
         "scheduledEtaTs": 1796753454000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753560783,
+        "cumulativeMins": 38,
+        "status": "已到站"
       },
       "36": {
         "seq": 36,
         "stopName": "小欖",
         "stopNameEn": "SIU LAM",
         "scheduledEtaTs": 1796753531000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753631085,
+        "cumulativeMins": 39,
+        "status": "已到站"
       },
       "37": {
         "seq": 37,
         "stopName": "小欖澄麗路",
         "stopNameEn": "CHING LAI ROAD SIU LAM",
         "scheduledEtaTs": 1796753580000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753631085,
+        "cumulativeMins": 39,
+        "status": "已到站"
       },
       "38": {
         "seq": 38,
         "stopName": "小欖村",
         "stopNameEn": "SIU LAM TSUEN",
         "scheduledEtaTs": 1796753605000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753672186,
+        "cumulativeMins": 40,
+        "status": "已到站"
       },
       "39": {
         "seq": 39,
         "stopName": "小欖新村",
         "stopNameEn": "SIU LAM SAN TSUEN",
         "scheduledEtaTs": 1796753628000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753672186,
+        "cumulativeMins": 40,
+        "status": "已到站"
       },
       "40": {
         "seq": 40,
         "stopName": "愛琴灣",
         "stopNameEn": "THE AEGEAN",
         "scheduledEtaTs": 1796753658000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753744279,
+        "cumulativeMins": 41,
+        "status": "已到站"
       },
       "41": {
         "seq": 41,
         "stopName": "小秀上村",
         "stopNameEn": "SIU SAU SHEUNG TSUEN",
         "scheduledEtaTs": 1796753690000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753744279,
+        "cumulativeMins": 41,
+        "status": "已到站"
       },
       "42": {
         "seq": 42,
         "stopName": "龍珠島",
         "stopNameEn": "PEARL ISLAND",
         "scheduledEtaTs": 1796753716000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753777975,
+        "cumulativeMins": 41,
+        "status": "已到站"
       },
       "43": {
         "seq": 43,
         "stopName": "愛琴海岸",
         "stopNameEn": "AEGEAN COAST",
         "scheduledEtaTs": 1796753801000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753895884,
+        "cumulativeMins": 43,
+        "status": "已到站"
       },
       "44": {
         "seq": 44,
         "stopName": "掃管笏變電站",
         "stopNameEn": "SO KWUN WAT SUB-STATION",
         "scheduledEtaTs": 1796753843000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753930087,
+        "cumulativeMins": 44,
+        "status": "已到站"
       },
       "45": {
         "seq": 45,
         "stopName": "星堤",
         "stopNameEn": "AVIGNON",
         "scheduledEtaTs": 1796753881000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753969689,
+        "cumulativeMins": 44,
+        "status": "已到站"
       },
       "46": {
         "seq": 46,
         "stopName": "掃管笏路88 號",
         "stopNameEn": "88 SO KWUN WAT ROAD",
         "scheduledEtaTs": 1796753927000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753969689,
+        "cumulativeMins": 44,
+        "status": "已到站"
       },
       "47": {
         "seq": 47,
         "stopName": "掃管笏",
         "stopNameEn": "SO KWUN WAT",
         "scheduledEtaTs": 1796753979000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796754041089,
+        "cumulativeMins": 46,
+        "status": "已到站"
       },
       "48": {
         "seq": 48,
         "stopName": "掃管笏路",
         "stopNameEn": "SO KWUN WAT ROAD",
         "scheduledEtaTs": 1796754012000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796754074881,
+        "cumulativeMins": 46,
+        "status": "已到站"
       },
       "49": {
         "seq": 49,
@@ -50384,189 +49064,189 @@
         "stopName": "北京道, 九龍公園徑",
         "stopNameEn": "Peking Road, Kowloon Park Drive",
         "scheduledEtaTs": 1796752205000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 7,
+        "status": "已到站"
       },
       "6": {
         "seq": 6,
         "stopName": "九龍酒店, 彌敦道",
         "stopNameEn": "Kowloon Hotel, Nathan Road",
         "scheduledEtaTs": 1796752292000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752361092,
+        "cumulativeMins": 8,
+        "status": "已到站"
       },
       "7": {
         "seq": 7,
         "stopName": "九龍清真寺, 彌敦道",
         "stopNameEn": "Kowloon Mosque, Nathan Road",
         "scheduledEtaTs": 1796752356000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752414584,
+        "cumulativeMins": 9,
+        "status": "已到站"
       },
       "8": {
         "seq": 8,
         "stopName": "栢麗購物大道, 彌敦道",
         "stopNameEn": "Park Lane Shopper's Boulevard, Nathan Road",
         "scheduledEtaTs": 1796752404000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752483983,
+        "cumulativeMins": 10,
+        "status": "已到站"
       },
       "9": {
         "seq": 9,
         "stopName": "柯士甸道, 彌敦道",
         "stopNameEn": "Austin Road, Nathan Road",
         "scheduledEtaTs": 1796752450000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752558689,
+        "cumulativeMins": 11,
+        "status": "已到站"
       },
       "10": {
         "seq": 10,
         "stopName": "九龍中央郵政局, 彌敦道",
         "stopNameEn": "Kowloon Central Post Office, Nathan Road",
         "scheduledEtaTs": 1796752557000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752706079,
+        "cumulativeMins": 13,
+        "status": "已到站"
       },
       "11": {
         "seq": 11,
         "stopName": "碧街, 彌敦道",
         "stopNameEn": "Pitt Street, Nathan Road",
         "scheduledEtaTs": 1796752643000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752848075,
+        "cumulativeMins": 16,
+        "status": "已到站"
       },
       "12": {
         "seq": 12,
         "stopName": "長沙街, 彌敦道",
         "stopNameEn": "Changsha Street, Nathan Road",
         "scheduledEtaTs": 1796752688000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752921485,
+        "cumulativeMins": 17,
+        "status": "已到站"
       },
       "13": {
         "seq": 13,
         "stopName": "雅蘭中心, 彌敦道",
         "stopNameEn": "Grand Plaza, Nathan Road",
         "scheduledEtaTs": 1796752762000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752921485,
+        "cumulativeMins": 17,
+        "status": "已到站"
       },
       "14": {
         "seq": 14,
         "stopName": "弼街, 彌敦道",
         "stopNameEn": "Bute Street, Nathan Road",
         "scheduledEtaTs": 1796752836000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752995083,
+        "cumulativeMins": 18,
+        "status": "已到站"
       },
       "15": {
         "seq": 15,
         "stopName": "太子站, 彌敦道",
         "stopNameEn": "Prince Edward Station, Nathan Road",
         "scheduledEtaTs": 1796752921000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753071582,
+        "cumulativeMins": 20,
+        "status": "已到站"
       },
       "16": {
         "seq": 16,
         "stopName": "楓樹街, 長沙灣道",
         "stopNameEn": "Maple Street, Cheung Sha Wan Road",
         "scheduledEtaTs": 1796752979000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753142784,
+        "cumulativeMins": 21,
+        "status": "已到站"
       },
       "17": {
         "seq": 17,
         "stopName": "黃竹街, 長沙灣道",
         "stopNameEn": "Wong Chuk Street, Cheung Sha Wan Road",
         "scheduledEtaTs": 1796753005000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753142784,
+        "cumulativeMins": 21,
+        "status": "已到站"
       },
       "18": {
         "seq": 18,
         "stopName": "北河街, 長沙灣道",
         "stopNameEn": "Pei Ho Street, Cheung Sha Wan Road",
         "scheduledEtaTs": 1796753093000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753213785,
+        "cumulativeMins": 22,
+        "status": "已到站"
       },
       "19": {
         "seq": 19,
         "stopName": "欽州街, 長沙灣道",
         "stopNameEn": "Yen Chow Street, Cheung Sha Wan Road",
         "scheduledEtaTs": 1796753115000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753213785,
+        "cumulativeMins": 22,
+        "status": "已到站"
       },
       "20": {
         "seq": 20,
         "stopName": "怡閣苑, 長沙灣道",
         "stopNameEn": "Yee Kok Court, Cheung Sha Wan Road",
         "scheduledEtaTs": 1796753209000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753259877,
+        "cumulativeMins": 23,
+        "status": "已到站"
       },
       "21": {
         "seq": 21,
         "stopName": "長沙灣遊樂場, 長沙灣道",
         "stopNameEn": "Cheung Sha Wan Playground, Cheung Sha Wan Road",
         "scheduledEtaTs": 1796753290000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753408580,
+        "cumulativeMins": 25,
+        "status": "已到站"
       },
       "22": {
         "seq": 22,
         "stopName": "興華街, 長沙灣道",
         "stopNameEn": "Hing Wah Street, Cheung Sha Wan Road",
         "scheduledEtaTs": 1796753356000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753480987,
+        "cumulativeMins": 26,
+        "status": "已到站"
       },
       "23": {
         "seq": 23,
         "stopName": "長沙灣廣場, 長沙灣道",
         "stopNameEn": "Cheung Sha Wan Plaza, Cheung Sha Wan Road",
         "scheduledEtaTs": 1796753422000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753480987,
+        "cumulativeMins": 26,
+        "status": "已到站"
       },
       "24": {
         "seq": 24,
         "stopName": "美孚, 荔枝角道",
         "stopNameEn": "Mei Foo, Lai Chi Kok Road",
         "scheduledEtaTs": 1796753493000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753631085,
+        "cumulativeMins": 29,
+        "status": "已到站"
       },
       "25": {
         "seq": 25,
         "stopName": "葵涌交匯處, 葵涌道",
         "stopNameEn": "Kwai Chung Interchange, Kwai Chung Road",
         "scheduledEtaTs": 1796753608000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753706285,
+        "cumulativeMins": 30,
+        "status": "已到站"
       },
       "26": {
         "seq": 26,
@@ -50723,90 +49403,90 @@
         "stopName": "廣生行大廈, 軒尼詩道",
         "stopNameEn": "Kwong Sang Hong Building, Hennessy Road",
         "scheduledEtaTs": 1796752241000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752290484,
+        "cumulativeMins": 7,
+        "status": "已到站"
       },
       "5": {
         "seq": 5,
         "stopName": "菲林明道, 軒尼詩道",
         "stopNameEn": "Fleming Road, Hennessy Road",
         "scheduledEtaTs": 1796752338000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752361092,
+        "cumulativeMins": 8,
+        "status": "已到站"
       },
       "6": {
         "seq": 6,
         "stopName": "盧押道, 軒尼詩道",
         "stopNameEn": "Luard Road, Hennessy Road",
         "scheduledEtaTs": 1796752391000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752483983,
+        "cumulativeMins": 10,
+        "status": "已到站"
       },
       "7": {
         "seq": 7,
         "stopName": "金鐘 - 太古廣場, 金鐘道",
         "stopNameEn": "Admiralty - Pacific Place, Queensway",
         "scheduledEtaTs": 1796752473000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752558689,
+        "cumulativeMins": 11,
+        "status": "已到站"
       },
       "8": {
         "seq": 8,
         "stopName": "滙豐總行大廈, 皇后大道中",
         "stopNameEn": "HSBC Main Building, Queen's Road Central",
         "scheduledEtaTs": 1796752563000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752630486,
+        "cumulativeMins": 12,
+        "status": "已到站"
       },
       "9": {
         "seq": 9,
         "stopName": "砵典乍街, 干諾道中",
         "stopNameEn": "Pottinger Street, Connaught Road Central",
         "scheduledEtaTs": 1796752702000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752777981,
+        "cumulativeMins": 15,
+        "status": "已到站"
       },
       "10": {
         "seq": 10,
         "stopName": "租庇利街, 干諾道中",
         "stopNameEn": "Jubilee Street, Connaught Road Central",
         "scheduledEtaTs": 1796752738000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752777981,
+        "cumulativeMins": 15,
+        "status": "已到站"
       },
       "11": {
         "seq": 11,
         "stopName": "永安中心, 干諾道中",
         "stopNameEn": "Wing On Centre, Connaught Road Central",
         "scheduledEtaTs": 1796752779000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752848075,
+        "cumulativeMins": 16,
+        "status": "已到站"
       },
       "12": {
         "seq": 12,
         "stopName": "皇后街, 干諾道西",
         "stopNameEn": "Queen Street, Connaught Road West",
         "scheduledEtaTs": 1796752896000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796752995083,
+        "cumulativeMins": 18,
+        "status": "已到站"
       },
       "13": {
         "seq": 13,
         "stopName": "西區海底隧道巴士轉乘站",
         "stopNameEn": "Western Harbour Crossing Bus-Bus Interchange",
         "scheduledEtaTs": 1796753175000,
-        "actualArrivalTs": null,
-        "cumulativeMins": null,
-        "status": "待抵達"
+        "actualArrivalTs": 1796753213785,
+        "cumulativeMins": 22,
+        "status": "已到站"
       },
       "14": {
         "seq": 14,
@@ -51002,6 +49682,1326 @@
         "stopName": "龍門居",
         "stopNameEn": "Lung Mun Oasis",
         "scheduledEtaTs": 1796755731000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      }
+    }
+  },
+  "KMB_N260_outbound_1_DEP_1796752800000": {
+    "tripId": "KMB_N260_outbound_1_DEP_1796752800000",
+    "routeKeyPrefix": "KMB_N260_outbound_1",
+    "date": "2026-12-09",
+    "operator": "KMB",
+    "route": "N260",
+    "dirParam": "outbound",
+    "destTc": "美孚",
+    "destEn": "MEI FOO",
+    "departureTs": 1796752800000,
+    "departureTimeStr": "02:00:00",
+    "isEstimatedDep": false,
+    "stops": {
+      "1": {
+        "seq": 1,
+        "stopName": "屯門碼頭總站",
+        "stopNameEn": "TUEN MUN PIER HEAD B/T",
+        "scheduledEtaTs": 1796752800000,
+        "actualArrivalTs": 1796752800000,
+        "cumulativeMins": 0,
+        "status": "已由總站開出"
+      },
+      "2": {
+        "seq": 2,
+        "stopName": "美樂花園",
+        "stopNameEn": "MELODY GARDEN",
+        "scheduledEtaTs": 1796752968000,
+        "actualArrivalTs": 1796752995083,
+        "cumulativeMins": 3,
+        "status": "已到站"
+      },
+      "3": {
+        "seq": 3,
+        "stopName": "蝴蝶站",
+        "stopNameEn": "BUTTERFLY STATION",
+        "scheduledEtaTs": 1796753033000,
+        "actualArrivalTs": 1796753071582,
+        "cumulativeMins": 5,
+        "status": "已到站"
+      },
+      "4": {
+        "seq": 4,
+        "stopName": "新屯門中心",
+        "stopNameEn": "SUN TUEN MUN CENTRE",
+        "scheduledEtaTs": 1796753095000,
+        "actualArrivalTs": 1796753142784,
+        "cumulativeMins": 6,
+        "status": "已到站"
+      },
+      "5": {
+        "seq": 5,
+        "stopName": "龍門站",
+        "stopNameEn": "LUNG MUN STATION",
+        "scheduledEtaTs": 1796753163000,
+        "actualArrivalTs": 1796753259877,
+        "cumulativeMins": 8,
+        "status": "已到站"
+      },
+      "6": {
+        "seq": 6,
+        "stopName": "青雲站",
+        "stopNameEn": "TSING WUN STATION",
+        "scheduledEtaTs": 1796753255000,
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 10,
+        "status": "已到站"
+      },
+      "7": {
+        "seq": 7,
+        "stopName": "鳴琴站",
+        "stopNameEn": "MING KUM STATION",
+        "scheduledEtaTs": 1796753285000,
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 10,
+        "status": "已到站"
+      },
+      "8": {
+        "seq": 8,
+        "stopName": "石排站",
+        "stopNameEn": "SHEK PAI STATION",
+        "scheduledEtaTs": 1796753406000,
+        "actualArrivalTs": 1796753480987,
+        "cumulativeMins": 11,
+        "status": "已到站"
+      },
+      "9": {
+        "seq": 9,
+        "stopName": "新圍苑",
+        "stopNameEn": "SAN WAI COURT",
+        "scheduledEtaTs": 1796753516000,
+        "actualArrivalTs": 1796753631085,
+        "cumulativeMins": 14,
+        "status": "已到站"
+      },
+      "10": {
+        "seq": 10,
+        "stopName": "兆邦苑",
+        "stopNameEn": "SIU PONG COURT",
+        "scheduledEtaTs": 1796753602000,
+        "actualArrivalTs": 1796753672186,
+        "cumulativeMins": 15,
+        "status": "已到站"
+      },
+      "11": {
+        "seq": 11,
+        "stopName": "寶田轉車站 - 寶田",
+        "stopNameEn": "PO TIN BBI - PO TIN",
+        "scheduledEtaTs": 1796753704000,
+        "actualArrivalTs": 1796753814976,
+        "cumulativeMins": 17,
+        "status": "已到站"
+      },
+      "12": {
+        "seq": 12,
+        "stopName": "大興警署",
+        "stopNameEn": "TAI HING POLICE STATION",
+        "scheduledEtaTs": 1796753827000,
+        "actualArrivalTs": 1796753969689,
+        "cumulativeMins": 19,
+        "status": "已到站"
+      },
+      "13": {
+        "seq": 13,
+        "stopName": "麒麟圍",
+        "stopNameEn": "KEI LUN WAI",
+        "scheduledEtaTs": 1796753968000,
+        "actualArrivalTs": 1796754041089,
+        "cumulativeMins": 21,
+        "status": "已到站"
+      },
+      "14": {
+        "seq": 14,
+        "stopName": "欣田邨",
+        "stopNameEn": "YAN TIN ESTATE",
+        "scheduledEtaTs": 1796754050000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "15": {
+        "seq": 15,
+        "stopName": "五柳路",
+        "stopNameEn": "NG LAU ROAD",
+        "scheduledEtaTs": 1796754127000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "16": {
+        "seq": 16,
+        "stopName": "虎地",
+        "stopNameEn": "FU TEI",
+        "scheduledEtaTs": 1796754201000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "17": {
+        "seq": 17,
+        "stopName": "紅橋",
+        "stopNameEn": "HUNG KIU",
+        "scheduledEtaTs": 1796754285000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "18": {
+        "seq": 18,
+        "stopName": "新墟街市",
+        "stopNameEn": "SAN HUI MARKET",
+        "scheduledEtaTs": 1796754348000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "19": {
+        "seq": 19,
+        "stopName": "屯門市中心總站",
+        "stopNameEn": "TUEN MUN CENTRAL BUS TERMINUS",
+        "scheduledEtaTs": 1796754464000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "20": {
+        "seq": 20,
+        "stopName": "安定邨",
+        "stopNameEn": "ON TING ESTATE",
+        "scheduledEtaTs": 1796754555000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "21": {
+        "seq": 21,
+        "stopName": "兆麟苑",
+        "stopNameEn": "SIU LUN COURT",
+        "scheduledEtaTs": 1796754644000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "22": {
+        "seq": 22,
+        "stopName": "豐景園",
+        "stopNameEn": "GOODVIEW GARDEN",
+        "scheduledEtaTs": 1796754717000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "23": {
+        "seq": 23,
+        "stopName": "屯門公路轉車站",
+        "stopNameEn": "TUEN MUN ROAD BBI",
+        "scheduledEtaTs": 1796755175000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "24": {
+        "seq": 24,
+        "stopName": "荃景圍天橋",
+        "stopNameEn": "TSUEN KING CIRCUIT FLYOVER",
+        "scheduledEtaTs": 1796755808000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "25": {
+        "seq": 25,
+        "stopName": "愉景新城",
+        "stopNameEn": "DISCOVERY PARK",
+        "scheduledEtaTs": 1796755896000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "26": {
+        "seq": 26,
+        "stopName": "荃灣站",
+        "stopNameEn": "TSUEN WAN STATION",
+        "scheduledEtaTs": 1796755958000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "27": {
+        "seq": 27,
+        "stopName": "荃灣眾安街",
+        "stopNameEn": "CHUNG ON STREET TSUEN WAN",
+        "scheduledEtaTs": 1796756042000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "28": {
+        "seq": 28,
+        "stopName": "大窩口轉車站 -大窩口站",
+        "stopNameEn": "TAI WO HAU BBI -TAI WO HAU STATION",
+        "scheduledEtaTs": 1796756145000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "29": {
+        "seq": 29,
+        "stopName": "昌榮路迴旋處",
+        "stopNameEn": "CHEUNG WING ROAD GYRATORY",
+        "scheduledEtaTs": 1796756245000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "30": {
+        "seq": 30,
+        "stopName": "葵俊苑",
+        "stopNameEn": "KWAI CHUN COURT",
+        "scheduledEtaTs": 1796756345000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "31": {
+        "seq": 31,
+        "stopName": "新葵興花園",
+        "stopNameEn": "SUN KWAI HING GARDENS",
+        "scheduledEtaTs": 1796756380000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "32": {
+        "seq": 32,
+        "stopName": "葵芳邨",
+        "stopNameEn": "KWAI FONG ESTATE",
+        "scheduledEtaTs": 1796756437000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "33": {
+        "seq": 33,
+        "stopName": "葵涌道荔景邨",
+        "stopNameEn": "LAI KING ESTATE KWAI CHUNG ROAD",
+        "scheduledEtaTs": 1796756516000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "34": {
+        "seq": 34,
+        "stopName": "葵涌交滙處",
+        "stopNameEn": "KWAI CHUNG INTERCHANGE",
+        "scheduledEtaTs": 1796756636000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "35": {
+        "seq": 35,
+        "stopName": "美孚轉車站",
+        "stopNameEn": "MEI FOO BBI",
+        "scheduledEtaTs": 1796756726000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "36": {
+        "seq": 36,
+        "stopName": "美孚巴士總站",
+        "stopNameEn": "MEI FOO BUS TERMINUS",
+        "scheduledEtaTs": 1796756867000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      }
+    }
+  },
+  "KMB_N260_inbound_1_DEP_1796752800000": {
+    "tripId": "KMB_N260_inbound_1_DEP_1796752800000",
+    "routeKeyPrefix": "KMB_N260_inbound_1",
+    "date": "2026-12-09",
+    "operator": "KMB",
+    "route": "N260",
+    "dirParam": "inbound",
+    "destTc": "屯門碼頭",
+    "destEn": "TUEN MUN PIER HEAD",
+    "departureTs": 1796752800000,
+    "departureTimeStr": "02:00:00",
+    "isEstimatedDep": false,
+    "stops": {
+      "1": {
+        "seq": 1,
+        "stopName": "美孚巴士總站",
+        "stopNameEn": "MEI FOO BUS TERMINUS",
+        "scheduledEtaTs": 1796752800000,
+        "actualArrivalTs": 1796752800000,
+        "cumulativeMins": 0,
+        "status": "已由總站開出"
+      },
+      "2": {
+        "seq": 2,
+        "stopName": "美孚轉車站",
+        "stopNameEn": "MEI FOO BBI",
+        "scheduledEtaTs": 1796752848000,
+        "actualArrivalTs": 1796752889980,
+        "cumulativeMins": 1,
+        "status": "已到站"
+      },
+      "3": {
+        "seq": 3,
+        "stopName": "葵涌交滙處",
+        "stopNameEn": "KWAI CHUNG INTERCHANGE",
+        "scheduledEtaTs": 1796752912000,
+        "actualArrivalTs": 1796752995083,
+        "cumulativeMins": 3,
+        "status": "已到站"
+      },
+      "4": {
+        "seq": 4,
+        "stopName": "葵涌道荔景邨",
+        "stopNameEn": "LAI KING ESTATE KWAI CHUNG ROAD",
+        "scheduledEtaTs": 1796753036000,
+        "actualArrivalTs": 1796753112074,
+        "cumulativeMins": 5,
+        "status": "已到站"
+      },
+      "5": {
+        "seq": 5,
+        "stopName": "葵芳邨",
+        "stopNameEn": "KWAI FONG ESTATE",
+        "scheduledEtaTs": 1796753130000,
+        "actualArrivalTs": 1796753259877,
+        "cumulativeMins": 8,
+        "status": "已到站"
+      },
+      "6": {
+        "seq": 6,
+        "stopName": "葵涌耀榮里",
+        "stopNameEn": "YIU WING LANE KWAI CHUNG",
+        "scheduledEtaTs": 1796753314000,
+        "actualArrivalTs": 1796753370177,
+        "cumulativeMins": 10,
+        "status": "已到站"
+      },
+      "7": {
+        "seq": 7,
+        "stopName": "葵涌健全街",
+        "stopNameEn": "KIN CHUEN STREET KWAI CHUNG",
+        "scheduledEtaTs": 1796753358000,
+        "actualArrivalTs": 1796753408580,
+        "cumulativeMins": 10,
+        "status": "已到站"
+      },
+      "8": {
+        "seq": 8,
+        "stopName": "大窩口轉車站-大窩口站",
+        "stopNameEn": "TAI WO HAU BBI-TAI WO HAU STATION",
+        "scheduledEtaTs": 1796753409000,
+        "actualArrivalTs": 1796753480987,
+        "cumulativeMins": 11,
+        "status": "已到站"
+      },
+      "9": {
+        "seq": 9,
+        "stopName": "荃灣眾安街",
+        "stopNameEn": "CHUNG ON STREET TSUEN WAN",
+        "scheduledEtaTs": 1796753500000,
+        "actualArrivalTs": 1796753560783,
+        "cumulativeMins": 13,
+        "status": "已到站"
+      },
+      "10": {
+        "seq": 10,
+        "stopName": "荃灣建明街",
+        "stopNameEn": "KIN MING STREET TSUEN WAN",
+        "scheduledEtaTs": 1796753590000,
+        "actualArrivalTs": 1796753631085,
+        "cumulativeMins": 14,
+        "status": "已到站"
+      },
+      "11": {
+        "seq": 11,
+        "stopName": "荃景圍天橋",
+        "stopNameEn": "TSUEN KING CIRCUIT FLYOVER",
+        "scheduledEtaTs": 1796753739000,
+        "actualArrivalTs": 1796753777975,
+        "cumulativeMins": 16,
+        "status": "已到站"
+      },
+      "12": {
+        "seq": 12,
+        "stopName": "屯門公路轉車站",
+        "stopNameEn": "TUEN MUN ROAD BBI",
+        "scheduledEtaTs": 1796754365000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "13": {
+        "seq": 13,
+        "stopName": "豐景園",
+        "stopNameEn": "GOODVIEW GARDEN",
+        "scheduledEtaTs": 1796754779000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "14": {
+        "seq": 14,
+        "stopName": "翠寧花園",
+        "stopNameEn": "TSUI NING GARDEN",
+        "scheduledEtaTs": 1796754818000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "15": {
+        "seq": 15,
+        "stopName": "友愛邨",
+        "stopNameEn": "YAU OI ESTATE",
+        "scheduledEtaTs": 1796754952000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "16": {
+        "seq": 16,
+        "stopName": "屯門市廣場",
+        "stopNameEn": "TUEN MUN TOWN PLAZA",
+        "scheduledEtaTs": 1796755084000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "17": {
+        "seq": 17,
+        "stopName": "新墟街市",
+        "stopNameEn": "SAN HUI MARKET",
+        "scheduledEtaTs": 1796755152000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "18": {
+        "seq": 18,
+        "stopName": "紅橋",
+        "stopNameEn": "HUNG KIU",
+        "scheduledEtaTs": 1796755206000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "19": {
+        "seq": 19,
+        "stopName": "虎地",
+        "stopNameEn": "FU TEI",
+        "scheduledEtaTs": 1796755308000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "20": {
+        "seq": 20,
+        "stopName": "五柳路",
+        "stopNameEn": "NG LAU ROAD",
+        "scheduledEtaTs": 1796755368000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "21": {
+        "seq": 21,
+        "stopName": "兆康路",
+        "stopNameEn": "SIU HONG ROAD",
+        "scheduledEtaTs": 1796755429000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "22": {
+        "seq": 22,
+        "stopName": "兆康苑兆賢閣",
+        "stopNameEn": "SIU YIN HOUSE SIU HONG COURT",
+        "scheduledEtaTs": 1796755535000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "23": {
+        "seq": 23,
+        "stopName": "屯門醫院",
+        "stopNameEn": "TUEN MUN HOSPITAL",
+        "scheduledEtaTs": 1796755568000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "24": {
+        "seq": 24,
+        "stopName": "寶怡花園",
+        "stopNameEn": "BLOSSOM GARDEN",
+        "scheduledEtaTs": 1796755699000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "25": {
+        "seq": 25,
+        "stopName": "寶田轉車站 - 盈豐園",
+        "stopNameEn": "PO TIN BBI - GOODRICH GARDEN",
+        "scheduledEtaTs": 1796755802000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "26": {
+        "seq": 26,
+        "stopName": "田景邨田樂樓",
+        "stopNameEn": "TIN LOK HOUSE TIN KING ESTATE",
+        "scheduledEtaTs": 1796755892000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "27": {
+        "seq": 27,
+        "stopName": "田景邨田裕樓",
+        "stopNameEn": "TIN YUE HOUSE TIN KING ESTATE",
+        "scheduledEtaTs": 1796755969000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "28": {
+        "seq": 28,
+        "stopName": "石排站",
+        "stopNameEn": "SHEK PAI STATION",
+        "scheduledEtaTs": 1796756082000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "29": {
+        "seq": 29,
+        "stopName": "鳴琴站",
+        "stopNameEn": "MING KUM STATION",
+        "scheduledEtaTs": 1796756203000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "30": {
+        "seq": 30,
+        "stopName": "青雲站",
+        "stopNameEn": "TSING WUN STATION",
+        "scheduledEtaTs": 1796756262000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "31": {
+        "seq": 31,
+        "stopName": "聖彼得堂",
+        "stopNameEn": "ST. PETER CHURCH",
+        "scheduledEtaTs": 1796756298000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "32": {
+        "seq": 32,
+        "stopName": "富健花園",
+        "stopNameEn": "GLORIOUS GARDEN",
+        "scheduledEtaTs": 1796756400000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "33": {
+        "seq": 33,
+        "stopName": "新屯門中心",
+        "stopNameEn": "SUN TUEN MUN CENTRE",
+        "scheduledEtaTs": 1796756441000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "34": {
+        "seq": 34,
+        "stopName": "兆山苑柳景閣",
+        "stopNameEn": "LAU KING HOUSE SIU SHAN COURT",
+        "scheduledEtaTs": 1796756518000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "35": {
+        "seq": 35,
+        "stopName": "蝴蝶邨蝶心樓",
+        "stopNameEn": "TIP SUM HOUSE BUTTERFLY ESTATE",
+        "scheduledEtaTs": 1796756603000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "36": {
+        "seq": 36,
+        "stopName": "湖景邨湖碧樓",
+        "stopNameEn": "WU PIK HOUSE WU KING ESTATE",
+        "scheduledEtaTs": 1796756637000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "37": {
+        "seq": 37,
+        "stopName": "屯門碼頭(兆禧苑)",
+        "stopNameEn": "TUEN MUN PIER HEAD(SIU HEI COURT)",
+        "scheduledEtaTs": 1796756719000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "38": {
+        "seq": 38,
+        "stopName": "屯門碼頭總站",
+        "stopNameEn": "TUEN MUN PIER HEAD B/T",
+        "scheduledEtaTs": 1796756824000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      }
+    }
+  },
+  "CTB_N962_outbound_1_DEP_1796753700000": {
+    "tripId": "CTB_N962_outbound_1_DEP_1796753700000",
+    "routeKeyPrefix": "CTB_N962_outbound_1",
+    "date": "2026-12-09",
+    "operator": "CTB",
+    "route": "N962",
+    "dirParam": "outbound",
+    "destTc": "銅鑼灣 (摩頓台)",
+    "destEn": "Causeway Bay (Moreton Terrace)",
+    "departureTs": 1796753700000,
+    "departureTimeStr": "02:15:00",
+    "isEstimatedDep": false,
+    "stops": {
+      "1": {
+        "seq": 1,
+        "stopName": "龍門居",
+        "stopNameEn": "Lung Mun Oasis",
+        "scheduledEtaTs": 1796753700000,
+        "actualArrivalTs": 1796753700000,
+        "cumulativeMins": 0,
+        "status": "已由總站開出"
+      },
+      "2": {
+        "seq": 2,
+        "stopName": "富健花園, 龍門路",
+        "stopNameEn": "Glorious Garden, Lung Mun Road",
+        "scheduledEtaTs": 1796753759000,
+        "actualArrivalTs": 1796753718285,
+        "cumulativeMins": 0,
+        "status": "已到站"
+      },
+      "3": {
+        "seq": 3,
+        "stopName": "新屯門中心, 龍門路",
+        "stopNameEn": "Sun Tuen Mun Centre, Lung Mun Road",
+        "scheduledEtaTs": 1796753775000,
+        "actualArrivalTs": 1796753756279,
+        "cumulativeMins": 1,
+        "status": "已到站"
+      },
+      "4": {
+        "seq": 4,
+        "stopName": "兆山苑, 龍門路",
+        "stopNameEn": "Siu Shan Court, Lung Mun Road",
+        "scheduledEtaTs": 1796753834000,
+        "actualArrivalTs": 1796753826976,
+        "cumulativeMins": 2,
+        "status": "已到站"
+      },
+      "5": {
+        "seq": 5,
+        "stopName": "蝴蝶邨蝶心樓, 湖翠路",
+        "stopNameEn": "Tip Sum House Butterfly Estate, Wu Chui Road",
+        "scheduledEtaTs": 1796753935000,
+        "actualArrivalTs": 1796754002881,
+        "cumulativeMins": 5,
+        "status": "已到站"
+      },
+      "6": {
+        "seq": 6,
+        "stopName": "湖景邨湖碧樓, 湖翠路",
+        "stopNameEn": "Wu Pik House Wu King Estate, Wu Chui Road",
+        "scheduledEtaTs": 1796753962000,
+        "actualArrivalTs": 1796754009000,
+        "cumulativeMins": 5,
+        "status": "已到站"
+      },
+      "7": {
+        "seq": 7,
+        "stopName": "湖景邨湖畔樓, 湖景路",
+        "stopNameEn": "Wu Boon House Wu King Estate, Wu King Road",
+        "scheduledEtaTs": 1796754023000,
+        "actualArrivalTs": 1796754053089,
+        "cumulativeMins": 6,
+        "status": "已到站"
+      },
+      "8": {
+        "seq": 8,
+        "stopName": "湖景邨湖翠樓, 湖景路",
+        "stopNameEn": "Wu Tsui House Wu King Estate, Wu King Road",
+        "scheduledEtaTs": 1796754061000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "9": {
+        "seq": 9,
+        "stopName": "屯門中央廣場, 海榮路",
+        "stopNameEn": "Tuen Mun Central Square, Hoi Wing Road",
+        "scheduledEtaTs": 1796754220000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "10": {
+        "seq": 10,
+        "stopName": "老鼠洲兒童遊樂場, 海榮路",
+        "stopNameEn": "Mouse Island Children's Playground, Hoi Wing Road",
+        "scheduledEtaTs": 1796754277000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "11": {
+        "seq": 11,
+        "stopName": "三聖邨, 青山公路",
+        "stopNameEn": "Sam Shing Estate, Castle Peak Road",
+        "scheduledEtaTs": 1796754349000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "12": {
+        "seq": 12,
+        "stopName": "青山灣泳灘, 青山公路",
+        "stopNameEn": "Castle Peak Beach, Castle Peak Road",
+        "scheduledEtaTs": 1796754373000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "13": {
+        "seq": 13,
+        "stopName": "海景花園, 青山公路",
+        "stopNameEn": "Seaview Garden, Castle Peak Road",
+        "scheduledEtaTs": 1796754404000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "14": {
+        "seq": 14,
+        "stopName": "咖啡灣, 青山公路",
+        "stopNameEn": "Cafeteria Beach, Castle Peak Road",
+        "scheduledEtaTs": 1796754445000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "15": {
+        "seq": 15,
+        "stopName": "黃金泳灘, 青山公路",
+        "stopNameEn": "Golden Beach, Castle Peak Road",
+        "scheduledEtaTs": 1796754491000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "16": {
+        "seq": 16,
+        "stopName": "香港黃金海岸, 青山公路",
+        "stopNameEn": "Hong Kong Gold Coast, Castle Peak Road",
+        "scheduledEtaTs": 1796754516000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "17": {
+        "seq": 17,
+        "stopName": "嘉和里村, 青山公路",
+        "stopNameEn": "Kar Wo Lei Tsuen, Castle Peak Road",
+        "scheduledEtaTs": 1796754561000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "18": {
+        "seq": 18,
+        "stopName": "小秀村, 青山公路",
+        "stopNameEn": "Siu Sau Tsuen, Castle Peak Road",
+        "scheduledEtaTs": 1796754614000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "19": {
+        "seq": 19,
+        "stopName": "愛琴灣, 青山公路",
+        "stopNameEn": "The Aegean, Castle Peak Road",
+        "scheduledEtaTs": 1796754653000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "20": {
+        "seq": 20,
+        "stopName": "小欖新村, 青山公路",
+        "stopNameEn": "Siu Lam San Tsuen, Castle Peak Road",
+        "scheduledEtaTs": 1796754675000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "21": {
+        "seq": 21,
+        "stopName": "小欖村, 青山公路",
+        "stopNameEn": "Siu Lam Tsuen, Castle Peak Road",
+        "scheduledEtaTs": 1796754709000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "22": {
+        "seq": 22,
+        "stopName": "澄麗路, 青山公路",
+        "stopNameEn": "Ching Lai Road, Castle Peak Road",
+        "scheduledEtaTs": 1796754727000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "23": {
+        "seq": 23,
+        "stopName": "大欖涌, 青山公路",
+        "stopNameEn": "Tai Lam Chung, Castle Peak Road",
+        "scheduledEtaTs": 1796754810000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "24": {
+        "seq": 24,
+        "stopName": "屯門公路巴士轉乘站, 青山公路",
+        "stopNameEn": "Tuen Mun Road Bus-Bus Interchange, Castle Peak Road",
+        "scheduledEtaTs": 1796754858000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "25": {
+        "seq": 25,
+        "stopName": "西區海底隧道巴士轉乘站",
+        "stopNameEn": "Western Harbour Crossing Bus-Bus Interchange",
+        "scheduledEtaTs": 1796756101000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "26": {
+        "seq": 26,
+        "stopName": "港澳碼頭, 干諾道中",
+        "stopNameEn": "Macao Ferry, Connaught Road Central",
+        "scheduledEtaTs": 1796756443000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "27": {
+        "seq": 27,
+        "stopName": "海港政府大樓, 統一碼頭道",
+        "stopNameEn": "Harbour Building, Pier Road",
+        "scheduledEtaTs": 1796756512000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "28": {
+        "seq": 28,
+        "stopName": "怡和大廈, 干諾道中",
+        "stopNameEn": "Jardine House, Connaught Road Central",
+        "scheduledEtaTs": 1796756599000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "29": {
+        "seq": 29,
+        "stopName": "金鐘 - 力寶中心, 紅棉路",
+        "stopNameEn": "Admiralty - Lippo Centre, Cotton Tree Drive",
+        "scheduledEtaTs": 1796756658000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "30": {
+        "seq": 30,
+        "stopName": "金鐘 - 統一中心, 金鐘道",
+        "stopNameEn": "Admiralty - United Centre, Queensway",
+        "scheduledEtaTs": 1796756686000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "31": {
+        "seq": 31,
+        "stopName": "軍器廠街, 軒尼詩道",
+        "stopNameEn": "Arsenal Street, Hennessy Road",
+        "scheduledEtaTs": 1796756724000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "32": {
+        "seq": 32,
+        "stopName": "菲林明道, 軒尼詩道",
+        "stopNameEn": "Fleming Road, Hennessy Road",
+        "scheduledEtaTs": 1796756798000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "33": {
+        "seq": 33,
+        "stopName": "杜老誌道, 軒尼詩道",
+        "stopNameEn": "Tonnochy Road, Hennessy Road",
+        "scheduledEtaTs": 1796756925000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "34": {
+        "seq": 34,
+        "stopName": "銅鑼灣 - 崇光百貨, 軒尼詩道",
+        "stopNameEn": "Causeway Bay - Sogo Department Store, Hennessy Road",
+        "scheduledEtaTs": 1796757068000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "35": {
+        "seq": 35,
+        "stopName": "聖保祿醫院, 銅鑼灣道",
+        "stopNameEn": "St. Paul's Hospital, Tung Lo Wan Road",
+        "scheduledEtaTs": 1796757205000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "36": {
+        "seq": 36,
+        "stopName": "銅鑼灣 (摩頓台)",
+        "stopNameEn": "Causeway Bay (Moreton Terrace)",
+        "scheduledEtaTs": 1796757282000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      }
+    }
+  },
+  "KMB_NA33_outbound_1_DEP_1796753814976": {
+    "tripId": "KMB_NA33_outbound_1_DEP_1796753814976",
+    "routeKeyPrefix": "KMB_NA33_outbound_1",
+    "date": "2026-12-09",
+    "operator": "KMB",
+    "route": "NA33",
+    "dirParam": "outbound",
+    "destTc": "屯門(富泰邨)",
+    "destEn": "TUEN MUN (FU TAI ESTATE)",
+    "departureTs": 1796753814976,
+    "departureTimeStr": "02:16:54",
+    "isEstimatedDep": false,
+    "stops": {
+      "1": {
+        "seq": 1,
+        "stopName": "國泰城",
+        "stopNameEn": "CATHAY CITY",
+        "scheduledEtaTs": 1796753700000,
+        "actualArrivalTs": 1796753814976,
+        "cumulativeMins": 0,
+        "status": "已由總站開出"
+      },
+      "2": {
+        "seq": 2,
+        "stopName": "機場地面運輸中心",
+        "stopNameEn": "AIRPORT (GTC)",
+        "scheduledEtaTs": 1796754001000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "3": {
+        "seq": 3,
+        "stopName": "港珠澳大橋香港口岸",
+        "stopNameEn": "HZMB HONG KONG PORT",
+        "scheduledEtaTs": 1796754426000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "4": {
+        "seq": 4,
+        "stopName": "屯門赤鱲角隧道轉車站",
+        "stopNameEn": "TUEN MUN CHEK LAP KOK TUNNEL BBI",
+        "scheduledEtaTs": 1796755025000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "5": {
+        "seq": 5,
+        "stopName": "蝴蝶灣",
+        "stopNameEn": "BUTTERFLY BEACH",
+        "scheduledEtaTs": 1796755160000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "6": {
+        "seq": 6,
+        "stopName": "蝴蝶站",
+        "stopNameEn": "BUTTERFLY STATION",
+        "scheduledEtaTs": 1796755226000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "7": {
+        "seq": 7,
+        "stopName": "新屯門中心",
+        "stopNameEn": "SUN TUEN MUN CENTRE",
+        "scheduledEtaTs": 1796755307000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "8": {
+        "seq": 8,
+        "stopName": "龍門站",
+        "stopNameEn": "LUNG MUN STATION",
+        "scheduledEtaTs": 1796755389000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "9": {
+        "seq": 9,
+        "stopName": "豐景園",
+        "stopNameEn": "GOODVIEW GARDEN",
+        "scheduledEtaTs": 1796755554000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "10": {
+        "seq": 10,
+        "stopName": "翠寧花園",
+        "stopNameEn": "TSUI NING GARDEN",
+        "scheduledEtaTs": 1796755592000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "11": {
+        "seq": 11,
+        "stopName": "友愛邨",
+        "stopNameEn": "YAU OI ESTATE",
+        "scheduledEtaTs": 1796755715000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "12": {
+        "seq": 12,
+        "stopName": "屯門公園",
+        "stopNameEn": "TUEN MUN PARK",
+        "scheduledEtaTs": 1796755776000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "13": {
+        "seq": 13,
+        "stopName": "屯門站總站",
+        "stopNameEn": "TUEN MUN STATION BUS TERMINUS",
+        "scheduledEtaTs": 1796755930000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "14": {
+        "seq": 14,
+        "stopName": "屯門消防局",
+        "stopNameEn": "TUEN MUN FIRE STATION",
+        "scheduledEtaTs": 1796756193000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "15": {
+        "seq": 15,
+        "stopName": "鳴琴站",
+        "stopNameEn": "MING KUM STATION",
+        "scheduledEtaTs": 1796756260000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "16": {
+        "seq": 16,
+        "stopName": "中電",
+        "stopNameEn": "CHINA LIGHT BUILDING",
+        "scheduledEtaTs": 1796756388000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "17": {
+        "seq": 17,
+        "stopName": "台山小學",
+        "stopNameEn": "TOI SHAN PRIMARY SCHOOL",
+        "scheduledEtaTs": 1796756468000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "18": {
+        "seq": 18,
+        "stopName": "大興體育館",
+        "stopNameEn": "TAI HING SPORTS CENTRE",
+        "scheduledEtaTs": 1796756566000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "19": {
+        "seq": 19,
+        "stopName": "建生邨樂生樓",
+        "stopNameEn": "LOK SANG HOUSE, KIN SANG ESTATE",
+        "scheduledEtaTs": 1796756655000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "20": {
+        "seq": 20,
+        "stopName": "新圍苑",
+        "stopNameEn": "SAN WAI COURT",
+        "scheduledEtaTs": 1796756727000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "21": {
+        "seq": 21,
+        "stopName": "兆邦苑",
+        "stopNameEn": "SIU PONG COURT",
+        "scheduledEtaTs": 1796756816000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "22": {
+        "seq": 22,
+        "stopName": "寶田轉車站 - 寶田",
+        "stopNameEn": "PO TIN BBI - PO TIN",
+        "scheduledEtaTs": 1796756881000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "23": {
+        "seq": 23,
+        "stopName": "和田邨",
+        "stopNameEn": "WO TIN ESTATE",
+        "scheduledEtaTs": 1796757012000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "24": {
+        "seq": 24,
+        "stopName": "NOVO LAND",
+        "stopNameEn": "NOVO LAND",
+        "scheduledEtaTs": 1796757100000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "25": {
+        "seq": 25,
+        "stopName": "紫田村",
+        "stopNameEn": "TSZ TIN TSUEN",
+        "scheduledEtaTs": 1796757158000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "26": {
+        "seq": 26,
+        "stopName": "欣田邨",
+        "stopNameEn": "YAN TIN ESTATE",
+        "scheduledEtaTs": 1796757229000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "27": {
+        "seq": 27,
+        "stopName": "五柳路",
+        "stopNameEn": "NG LAU ROAD",
+        "scheduledEtaTs": 1796757311000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "28": {
+        "seq": 28,
+        "stopName": "富泰邨",
+        "stopNameEn": "FU TAI ESTATE",
+        "scheduledEtaTs": 1796757415000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "29": {
+        "seq": 29,
+        "stopName": "聚康山莊",
+        "stopNameEn": "BENEVILLE",
+        "scheduledEtaTs": 1796757457000,
+        "actualArrivalTs": null,
+        "cumulativeMins": null,
+        "status": "待抵達"
+      },
+      "30": {
+        "seq": 30,
+        "stopName": "富泰邨總站",
+        "stopNameEn": "FU TAI ESTATE BUS TERMINUS",
+        "scheduledEtaTs": 1796757534000,
         "actualArrivalTs": null,
         "cumulativeMins": null,
         "status": "待抵達"
